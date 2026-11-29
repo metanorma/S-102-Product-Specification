@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<metanorma xmlns="https://www.metanorma.org/ns/standoc" type="presentation" version="1.4.8" schema-version="v2.3.0" flavor="iho">
+<metanorma xmlns="https://www.metanorma.org/ns/standoc" type="presentation" version="1.4.11" schema-version="v2.3.0" flavor="iho">
 <bibdata type="standard">
 <title language="en" type="main">Bathymetric Surface Product Specification</title>
 <docidentifier primary="true" type="IHO">S-102</docidentifier><docnumber>102</docnumber><date type="published"><on>2024-12</on></date><contributor><role type="author"/><organization>
@@ -244,7 +244,7 @@ sourcecode .nt {
 </table>
 </clause></preface><sections>
 
-<clause id="sec-overview" anchor="sec-overview" obligation="normative" semx-id="_349d566a-0bde-5d7f-a4fd-2ad2533fb162" displayorder="3">
+<clause id="sec-overview" anchor="sec-overview" obligation="normative" semx-id="_d73814d2-d799-b6ad-9201-6bf1623763b7" displayorder="3">
 <title id="_c6adaea6-a036-2e0d-8793-b30900cc2285" semx-id="_6a13218d-655a-ce5a-a75b-2a8f4a2affc3">Overview</title><fmt-title depth="1" id="_ae9412d6-10af-04cc-f253-5617e451e298"><span class="fmt-caption-label"><semx element="autonum" source="sec-overview">1</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_c6adaea6-a036-2e0d-8793-b30900cc2285">Overview</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Section</span> <semx element="autonum" source="sec-overview">1</semx></fmt-xref-label>
 <p id="_63d21965-446c-02b9-fecb-699d6e8faa7a" semx-id="_63d21965-446c-02b9-fecb-699d6e8faa7a">With the advent of electronic navigation and the technological progress of surveying systems and production capabilities, the ability to enhance maritime navigation with the portrayal of high-resolution bathymetry has become a requirement. The provision and utilization of such data in a standardized format is essential to support the safe and precise navigation of marine vessels, and furthermore an important basis for many other maritime applications.</p>
 
@@ -253,10 +253,10 @@ sourcecode .nt {
 <p id="_b83bc247-8615-c795-0bf2-b55449a37e69" semx-id="_b83bc247-8615-c795-0bf2-b55449a37e69">This document describes an S-100 compliant product specification for a bathymetric surface product. Incorporating aspects of the navigation surface concept <eref type="inline" bibitemid="NavigationSurface" citeas="The Navigation Surface" id="_2e92ecb1-f514-e637-64e4-277bc8b3c83a">[Smith et al, 2002]</eref><semx element="eref" source="_2e92ecb1-f514-e637-64e4-277bc8b3c83a"><fmt-xref type="inline" target="NavigationSurface">[Smith et al, 2002]</fmt-xref></semx>, an S-102 bathymetric surface product is a digital elevation model which represents the seafloor in a regular grid structure. It can be used alone or as an important element/source for future S-100 conformant ECDIS navigation. The product specification is based on the IHO S-100 framework specification and the ISO 19100 series of standards. It comprises the content model (spatial structure and metadata), encoding structure, portrayal and exchange file format for a bathymetric surface product.</p>
 </clause>
 
-<references id="_1ff7f1fa-21ac-51d2-1d32-fbb34572d144" normative="true" obligation="informative" semx-id="_1ff7f1fa-21ac-51d2-1d32-fbb34572d144">
-<title id="_95eda529-3fe2-e4d7-ac63-b961772d8d11" semx-id="_72654c3d-2b1e-ad22-df33-e3b55e043dfd">References</title><fmt-title depth="2" id="_230bbeee-93da-2bf8-ce3a-28f8034f3da0"><span class="fmt-caption-label"><semx element="autonum" source="sec-overview">1</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_1ff7f1fa-21ac-51d2-1d32-fbb34572d144">2</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_95eda529-3fe2-e4d7-ac63-b961772d8d11">References</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Clause</span> <semx element="autonum" source="sec-overview">1</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_1ff7f1fa-21ac-51d2-1d32-fbb34572d144">2</semx></fmt-xref-label>
-<bibitem id="iho-s100" type="standard" schema-version="v1.5.6" anchor="iho-s100" semx-id="_81e0864a-d890-3579-b553-ec88b8f2c6e5"><biblio-tag>[1]<tab/></biblio-tag><formattedref>S-100 edition 5.2.0: IHO Universal Hydrographic Data Model, International Hydrographic Organization (IHO) (<fmt-link target="https://iho.int/uploads/user/pubs/standards/s-100/S-100_5.2.0_Final_Clean.pdf">https://iho.int/uploads/user/pubs/standards/s-100/S-100_5.2.0_Final_Clean.pdf</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<references id="_aa735420-6f65-9428-680c-892ec7d2eed3" normative="true" obligation="informative" semx-id="_aa735420-6f65-9428-680c-892ec7d2eed3">
+<title id="_95eda529-3fe2-e4d7-ac63-b961772d8d11" semx-id="_72654c3d-2b1e-ad22-df33-e3b55e043dfd">References</title><fmt-title depth="2" id="_230bbeee-93da-2bf8-ce3a-28f8034f3da0"><span class="fmt-caption-label"><semx element="autonum" source="sec-overview">1</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_aa735420-6f65-9428-680c-892ec7d2eed3">2</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_95eda529-3fe2-e4d7-ac63-b961772d8d11">References</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Clause</span> <semx element="autonum" source="sec-overview">1</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_aa735420-6f65-9428-680c-892ec7d2eed3">2</semx></fmt-xref-label>
+<bibitem id="iho-s100" type="standard" schema-version="v1.5.6" anchor="iho-s100" semx-id="_85a27883-9ed3-f9ed-897e-763450c0bbf6"><biblio-tag>[1]<tab/></biblio-tag><formattedref>S-100 edition 5.2.0: IHO Universal Hydrographic Data Model, International Hydrographic Organization (IHO) (<fmt-link target="https://iho.int/uploads/user/pubs/standards/s-100/S-100_5.2.0_Final_Clean.pdf">https://iho.int/uploads/user/pubs/standards/s-100/S-100_5.2.0_Final_Clean.pdf</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" type="main">IHO Universal Hydrographic Data Model</title>
 
@@ -333,11 +333,11 @@ sourcecode .nt {
     <formattedPlace>Monaco</formattedPlace>
   </place>
   <validity>
-    <validityBegins>2024-06-07T00:00:00Z</validityBegins>
+    <validityBegins>2024-06-07</validityBegins>
   </validity>
 </bibitem>
-<bibitem id="iho-s44" type="standard" schema-version="v1.5.6" anchor="iho-s44" semx-id="_cf7c9847-d772-cd00-2e62-1574f9ec2fc1"><biblio-tag>[2]<tab/></biblio-tag><formattedref>S-44 edition 6.2.0: IHO Standards for Hydrographic Surveys, International Hydrographic Organization (IHO) (<fmt-link target="https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf">https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<bibitem id="iho-s44" type="standard" schema-version="v1.5.6" anchor="iho-s44" semx-id="_9a1bc966-e3fc-97df-ec00-952c79f7eae1"><biblio-tag>[2]<tab/></biblio-tag><formattedref>S-44 edition 6.2.0: IHO Standards for Hydrographic Surveys, International Hydrographic Organization (IHO) (<fmt-link target="https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf">https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" type="main">IHO Standards for Hydrographic Surveys</title>
 
@@ -425,11 +425,11 @@ sourcecode .nt {
     <formattedPlace>Monaco</formattedPlace>
   </place>
   <validity>
-    <validityBegins>2024-10-01T00:00:00Z</validityBegins>
+    <validityBegins>2024-10-01</validityBegins>
   </validity>
 </bibitem>
-<bibitem id="iho-s4" type="standard" schema-version="v1.5.6" anchor="iho-s4" semx-id="_d2fd21a2-3fde-8107-ae78-1948a31402d3"><biblio-tag>[3]<tab/></biblio-tag><formattedref>S-4 edition 4.10.0: Regulations for International (INT) Charts and Chart Specifications of the IHO, International Hydrographic Organization (IHO) (<fmt-link target="https://iho.int/uploads/user/pubs/standards/s-4/S-4%20Ed%204.10.0_FINAL.pdf">https://iho.int/uploads/user/pubs/standards/s-4/S-4%20Ed%204.10.0_FINAL.pdf</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<bibitem id="iho-s4" type="standard" schema-version="v1.5.6" anchor="iho-s4" semx-id="_50fac3a3-edd6-23a2-4d10-c7da9e6cec6a"><biblio-tag>[3]<tab/></biblio-tag><formattedref>S-4 edition 4.10.0: Regulations for International (INT) Charts and Chart Specifications of the IHO, International Hydrographic Organization (IHO) (<fmt-link target="https://iho.int/uploads/user/pubs/standards/s-4/S-4%20Ed%204.10.0_FINAL.pdf">https://iho.int/uploads/user/pubs/standards/s-4/S-4%20Ed%204.10.0_FINAL.pdf</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" type="main">Regulations for International (INT) Charts and Chart Specifications of the IHO</title>
 
@@ -584,11 +584,11 @@ sourcecode .nt {
     <formattedPlace>Monaco</formattedPlace>
   </place>
   <validity>
-    <validityBegins>2026-03-01T00:00:00Z</validityBegins>
+    <validityBegins>2026-03-01</validityBegins>
   </validity>
 </bibitem>
-<bibitem id="iho-s32" type="standard" schema-version="v1.5.6" anchor="iho-s32" semx-id="_97306f1c-54a3-50bf-00ad-95e2ab86a464"><biblio-tag>[4]<tab/></biblio-tag><formattedref>S-32 edition 1.0.0: Hydrographic Dictionary — Glossary of ECDIS Related Terms, International Hydrographic Organization (IHO) (<fmt-link target="https://portal.iho.int/iho-ohi/S32/">https://portal.iho.int/iho-ohi/S32/</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<bibitem id="iho-s32" type="standard" schema-version="v1.5.6" anchor="iho-s32" semx-id="_77258af4-77fd-d858-e201-afc4215a398b"><biblio-tag>[4]<tab/></biblio-tag><formattedref>S-32 edition 1.0.0: Hydrographic Dictionary — Glossary of ECDIS Related Terms, International Hydrographic Organization (IHO) (<fmt-link target="https://portal.iho.int/iho-ohi/S32/">https://portal.iho.int/iho-ohi/S32/</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" type="main">Hydrographic Dictionary — Glossary of ECDIS Related Terms</title>
 
@@ -675,11 +675,11 @@ sourcecode .nt {
     <formattedPlace>Monaco</formattedPlace>
   </place>
   <validity>
-    <validityBegins>1994-01-01T00:00:00Z</validityBegins>
+    <validityBegins>1994-01-01</validityBegins>
   </validity>
 </bibitem>
-<bibitem id="iso-8601" type="standard" schema-version="v1.5.6" anchor="iso-8601" semx-id="_3ebf1b36-0370-6a2c-93e2-55eebe110cab"><biblio-tag>[5]<tab/></biblio-tag><formattedref>ISO 8601:2004: Data elements and interchange formats — Information interchange — Representation of dates and times, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/40874.html">https://www.iso.org/standard/40874.html</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<bibitem id="iso-8601" type="standard" schema-version="v1.5.6" anchor="iso-8601" semx-id="_d53c96e6-39da-309d-e3ce-9dad5af03f21"><biblio-tag>[5]<tab/></biblio-tag><formattedref>ISO 8601:2004: Data elements and interchange formats — Information interchange — Representation of dates and times, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/40874.html">https://www.iso.org/standard/40874.html</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Data elements and interchange formats</title>
 
@@ -794,8 +794,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-639-2" type="standard" schema-version="v1.5.6" anchor="iso-639-2" semx-id="_39eaf99f-edeb-b053-28f1-07c12a5e8650"><biblio-tag>[6]<tab/></biblio-tag><formattedref>ISO 639-2:1998: Codes for the representation of names of languages — Part 2: Alpha-3 code, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/4767.html">https://www.iso.org/standard/4767.html</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<bibitem id="iso-639-2" type="standard" schema-version="v1.5.6" anchor="iso-639-2" semx-id="_29c693ae-cc27-2904-d494-f8352c32365c"><biblio-tag>[6]<tab/></biblio-tag><formattedref>ISO 639-2:1998: Codes for the representation of names of languages — Part 2: Alpha-3 code, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/4767.html">https://www.iso.org/standard/4767.html</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-main">Codes for the representation of names of languages</title>
 
@@ -884,8 +884,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-19103" type="standard" schema-version="v1.5.6" anchor="iso-19103" semx-id="_a3767388-6947-d1f2-a2e6-2c37d0efff07"><biblio-tag>[7]<tab/></biblio-tag><formattedref>ISO 19103:2015: Geographic information — Conceptual schema language, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/56734.html">https://www.iso.org/standard/56734.html</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<bibitem id="iso-19103" type="standard" schema-version="v1.5.6" anchor="iso-19103" semx-id="_71ad2f27-b021-b9c8-960e-394cbd97a052"><biblio-tag>[7]<tab/></biblio-tag><formattedref>ISO 19103:2015: Geographic information — Conceptual schema language, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/56734.html">https://www.iso.org/standard/56734.html</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -984,8 +984,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-19111" type="standard" schema-version="v1.5.6" anchor="iso-19111" semx-id="_e665d12b-274d-28f7-7d9d-dee0d3e49a65"><biblio-tag>[8]<tab/></biblio-tag><formattedref>ISO 19111:2007: Geographic information — Spatial referencing by coordinates, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/41126.html">https://www.iso.org/standard/41126.html</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<bibitem id="iso-19111" type="standard" schema-version="v1.5.6" anchor="iso-19111" semx-id="_c12cbfe5-b03d-b29c-a948-de8a7f57532b"><biblio-tag>[8]<tab/></biblio-tag><formattedref>ISO 19111:2007: Geographic information — Spatial referencing by coordinates, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/41126.html">https://www.iso.org/standard/41126.html</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1092,8 +1092,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-19115-1" type="standard" schema-version="v1.5.6" anchor="iso-19115-1" semx-id="_18f47833-82d4-0bfa-b590-f8300389611c"><biblio-tag>[9]<tab/></biblio-tag><formattedref>ISO 19115-1:2014/Amd 1:2018: Geographic information — Metadata — Part 1: Fundamentals — Amendment 1, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/73118.html">https://www.iso.org/standard/73118.html</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<bibitem id="iso-19115-1" type="standard" schema-version="v1.5.6" anchor="iso-19115-1" semx-id="_eeddddfe-b802-0243-6108-a25ec3ce02dd"><biblio-tag>[9]<tab/></biblio-tag><formattedref>ISO 19115-1:2014/Amd 1:2018: Geographic information — Metadata — Part 1: Fundamentals — Amendment 1, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/73118.html">https://www.iso.org/standard/73118.html</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1195,8 +1195,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-19115-2" type="standard" schema-version="v1.5.6" anchor="iso-19115-2" semx-id="_a344bbce-8dfb-02a4-a15e-8628cb3a27ef"><biblio-tag>[10]<tab/></biblio-tag><formattedref>ISO 19115-2:2009: Geographic information — Metadata — Part 2: Extensions for imagery and gridded data, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/39229.html">https://www.iso.org/standard/39229.html</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<bibitem id="iso-19115-2" type="standard" schema-version="v1.5.6" anchor="iso-19115-2" semx-id="_f05b8dd0-40d0-03cd-e605-a337c6669be7"><biblio-tag>[10]<tab/></biblio-tag><formattedref>ISO 19115-2:2009: Geographic information — Metadata — Part 2: Extensions for imagery and gridded data, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/39229.html">https://www.iso.org/standard/39229.html</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1292,8 +1292,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-19115-3" type="standard" schema-version="v1.5.6" anchor="iso-19115-3" semx-id="_128ebf95-9087-5c08-8666-c9642c9ebce4"><biblio-tag>[11]<tab/></biblio-tag><formattedref>ISO/TS 19115-3:2016: Geographic information —  Metadata — Part 3: XML schema implementation for fundamental concepts, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/32579.html">https://www.iso.org/standard/32579.html</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<bibitem id="iso-19115-3" type="standard" schema-version="v1.5.6" anchor="iso-19115-3" semx-id="_9b453dcb-d128-be12-b612-37239c2d5237"><biblio-tag>[11]<tab/></biblio-tag><formattedref>ISO/TS 19115-3:2016: Geographic information —  Metadata — Part 3: XML schema implementation for fundamental concepts, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/32579.html">https://www.iso.org/standard/32579.html</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1388,8 +1388,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-19123" type="standard" schema-version="v1.5.6" anchor="iso-19123" semx-id="_80ea8108-c65c-ddb6-e8aa-c665a0045747"><biblio-tag>[12]<tab/></biblio-tag><formattedref>ISO 19123:2005: Geographic information — Schema for coverage geometry and functions, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/40121.html">https://www.iso.org/standard/40121.html</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<bibitem id="iso-19123" type="standard" schema-version="v1.5.6" anchor="iso-19123" semx-id="_aabe242c-827d-aded-b241-3be464d2f755"><biblio-tag>[12]<tab/></biblio-tag><formattedref>ISO 19123:2005: Geographic information — Schema for coverage geometry and functions, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/40121.html">https://www.iso.org/standard/40121.html</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1486,8 +1486,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-19129" type="standard" schema-version="v1.5.6" anchor="iso-19129" semx-id="_9ebc6cee-c1ff-d8c6-6a11-8b4b4afbb98f"><biblio-tag>[13]<tab/></biblio-tag><formattedref>ISO/TS 19129:2009: Geographic information — Imagery, gridded and coverage data framework, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/43041.html">https://www.iso.org/standard/43041.html</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<bibitem id="iso-19129" type="standard" schema-version="v1.5.6" anchor="iso-19129" semx-id="_42865f1f-c964-6277-089f-451bd6a8d012"><biblio-tag>[13]<tab/></biblio-tag><formattedref>ISO/TS 19129:2009: Geographic information — Imagery, gridded and coverage data framework, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/43041.html">https://www.iso.org/standard/43041.html</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1568,8 +1568,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-19131" type="standard" schema-version="v1.5.6" anchor="iso-19131" semx-id="_af14841b-cb73-e962-2fef-b13373748c6f"><biblio-tag>[14]<tab/></biblio-tag><formattedref>ISO 19131:2007/Amd 1:2011: Geographic information — Data product specifications — Amendment 1: Requirements relating to the inclusion of an application schema and feature catalogue and the treatment of coverages in an application schema., International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/51790.html">https://www.iso.org/standard/51790.html</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<bibitem id="iso-19131" type="standard" schema-version="v1.5.6" anchor="iso-19131" semx-id="_072ae6ea-c32a-ee75-4ada-18a46c3bf283"><biblio-tag>[14]<tab/></biblio-tag><formattedref>ISO 19131:2007/Amd 1:2011: Geographic information — Data product specifications — Amendment 1: Requirements relating to the inclusion of an application schema and feature catalogue and the treatment of coverages in an application schema., International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/51790.html">https://www.iso.org/standard/51790.html</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1681,8 +1681,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-iec-19501" type="standard" schema-version="v1.5.6" anchor="iso-iec-19501" semx-id="_ec9793d4-7b87-69e2-7829-bfe0eabb09e4"><biblio-tag>[15]<tab/></biblio-tag><formattedref>ISO/IEC 19501:2005: Information technology — Open Distributed Processing — Unified Modeling Language (UML) Version 1.4.2, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/32620.html">https://www.iso.org/standard/32620.html</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<bibitem id="iso-iec-19501" type="standard" schema-version="v1.5.6" anchor="iso-iec-19501" semx-id="_fb6dfb2c-52b4-b946-2d54-3423be55a90c"><biblio-tag>[15]<tab/></biblio-tag><formattedref>ISO/IEC 19501:2005: Information technology — Open Distributed Processing — Unified Modeling Language (UML) Version 1.4.2, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/32620.html">https://www.iso.org/standard/32620.html</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Information technology</title>
 
@@ -1777,8 +1777,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso3166" type="standard" schema-version="v1.5.6" anchor="iso3166" semx-id="_cf323763-f6bd-5086-96a2-bc5d463d95eb"><biblio-tag>[16]<tab/></biblio-tag><formattedref>ISO 3166-2:2013: Codes for the representation of names of countries and their subdivisions — Part 2: Country subdivision code, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/63546.html">https://www.iso.org/standard/63546.html</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<bibitem id="iso3166" type="standard" schema-version="v1.5.6" anchor="iso3166" semx-id="_f0138469-f223-57d9-3f72-c5380aa5a6d3"><biblio-tag>[16]<tab/></biblio-tag><formattedref>ISO 3166-2:2013: Codes for the representation of names of countries and their subdivisions — Part 2: Country subdivision code, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/63546.html">https://www.iso.org/standard/63546.html</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-main">Codes for the representation of names of countries and their subdivisions</title>
 
@@ -1878,8 +1878,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-ts-19130" type="standard" schema-version="v1.5.6" anchor="iso-ts-19130" semx-id="_12203e44-52f8-22df-129f-b9148513fdd0"><biblio-tag>[17]<tab/></biblio-tag><formattedref>ISO/TS 19130:2010: Geographic information — Imagery sensor models for geopositioning, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/51789.html">https://www.iso.org/standard/51789.html</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<bibitem id="iso-ts-19130" type="standard" schema-version="v1.5.6" anchor="iso-ts-19130" semx-id="_8ef4b956-75e3-1342-7c40-f97b42479ec4"><biblio-tag>[17]<tab/></biblio-tag><formattedref>ISO/TS 19130:2010: Geographic information — Imagery sensor models for geopositioning, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/51789.html">https://www.iso.org/standard/51789.html</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1968,8 +1968,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-ts-19130-2" type="standard" schema-version="v1.5.6" anchor="iso-ts-19130-2" semx-id="_c91db923-644d-11cb-608b-86cc66c7b8ef"><biblio-tag>[18]<tab/></biblio-tag><formattedref>ISO/TS 19130-2:2014: Geographic information — Imagery sensor models for geopositioning — Part 2: SAR, InSAR, lidar and sonar, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/56113.html">https://www.iso.org/standard/56113.html</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<bibitem id="iso-ts-19130-2" type="standard" schema-version="v1.5.6" anchor="iso-ts-19130-2" semx-id="_a861a13f-ad85-ef54-117a-3cd1d1125bef"><biblio-tag>[18]<tab/></biblio-tag><formattedref>ISO/TS 19130-2:2014: Geographic information — Imagery sensor models for geopositioning — Part 2: SAR, InSAR, lidar and sonar, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/56113.html">https://www.iso.org/standard/56113.html</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -2062,8 +2062,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-19139-1" type="standard" schema-version="v1.5.6" anchor="iso-19139-1" semx-id="_e28c4da9-11f8-f1c8-5b89-9f5af68d1789"><biblio-tag>[19]<tab/></biblio-tag><formattedref>ISO/TS 19139-1:2019: Geographic information — XML schema implementation — Part 1: Encoding rules, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/67253.html">https://www.iso.org/standard/67253.html</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<bibitem id="iso-19139-1" type="standard" schema-version="v1.5.6" anchor="iso-19139-1" semx-id="_1e480f9d-5af5-8714-7749-84a2be86fb1e"><biblio-tag>[19]<tab/></biblio-tag><formattedref>ISO/TS 19139-1:2019: Geographic information — XML schema implementation — Part 1: Encoding rules, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/67253.html">https://www.iso.org/standard/67253.html</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -2158,8 +2158,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-10646-1" type="standard" schema-version="v1.5.6" anchor="iso-10646-1" semx-id="_00a0d697-55ce-661b-0c31-63bff112e5ee"><biblio-tag>[20]<tab/></biblio-tag><formattedref>ISO/IEC 10646-1:2000: Information technology — Universal Multiple-Octet Coded Character Set (UCS) — Part 1: Architecture and Basic Multilingual Plane, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/29819.html">https://www.iso.org/standard/29819.html</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+<bibitem id="iso-10646-1" type="standard" schema-version="v1.5.6" anchor="iso-10646-1" semx-id="_255389b4-d1aa-4dee-4e8e-1acce13b6695"><biblio-tag>[20]<tab/></biblio-tag><formattedref>ISO/IEC 10646-1:2000: Information technology — Universal Multiple-Octet Coded Character Set (UCS) — Part 1: Architecture and Basic Multilingual Plane, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/29819.html">https://www.iso.org/standard/29819.html</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Information technology</title>
 
@@ -6034,17 +6034,19 @@ sourcecode .nt {
 </clause>
 
 
-</sections><annex id="annex-data-classification-and-encoding-guide" anchor="annex-data-classification-and-encoding-guide" obligation="normative" semx-id="_0b2e22ab-f7c4-5927-15d2-ec22bfbfa2fb" autonum="A" displayorder="15">
+</sections><annex id="annex-data-classification-and-encoding-guide" anchor="annex-data-classification-and-encoding-guide" obligation="normative" semx-id="_d23bfca6-ffd1-7466-d49b-1ad1e5090261" autonum="A" displayorder="15">
 <title id="_81288ae3-54fe-b231-11f7-24706137a7a1" semx-id="_a4953499-d206-796a-a9f4-610abb842968">Data Classification and Encoding Guide</title><fmt-title id="_573ddd6e-47d9-a6d4-bd7e-6d6c8ce2291b"><span class="fmt-caption-label"><strong><span class="fmt-element-name">Annex</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx></strong></span><span class="fmt-caption-delim"><br/></span><semx element="title" source="_81288ae3-54fe-b231-11f7-24706137a7a1"><strong>Data Classification and Encoding Guide</strong></semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Annex</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx></fmt-xref-label><variant-title type="toc"><span class="fmt-caption-label"><span class="fmt-element-name">Annex</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_81288ae3-54fe-b231-11f7-24706137a7a1">Data Classification and Encoding Guide</semx></variant-title>
-<clause id="_d4b9bf47-1b58-f1ae-2f02-8b08f47bb95e" obligation="normative" semx-id="_d4b9bf47-1b58-f1ae-2f02-8b08f47bb95e">
-<title id="_3a1cda62-8ce9-5aff-3dfe-2aae7052ac8b" semx-id="_55d3c9ea-cc83-8503-95f0-a828e6f4dd9d">Features</title><fmt-title depth="2" id="_4dff66dd-82dd-fe9b-7f03-ca683f085fec"><span class="fmt-caption-label"><semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_d4b9bf47-1b58-f1ae-2f02-8b08f47bb95e">1</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_3a1cda62-8ce9-5aff-3dfe-2aae7052ac8b">Features</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Annex</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_d4b9bf47-1b58-f1ae-2f02-8b08f47bb95e">1</semx></fmt-xref-label>
-<clause id="_2cdc73ca-9f45-adae-e01d-7cea7d1c12d1" obligation="normative" semx-id="_2cdc73ca-9f45-adae-e01d-7cea7d1c12d1">
-<title id="_386909a4-0e1d-6825-d9de-26350ba0ca58" semx-id="_26e12aa4-5606-bb23-b656-d85142f9152f">BathymetryCoverage</title><fmt-title depth="3" id="_960b15d7-6a25-ac54-ef70-a5e92c26f6e9"><span class="fmt-caption-label"><semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_d4b9bf47-1b58-f1ae-2f02-8b08f47bb95e">1</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_2cdc73ca-9f45-adae-e01d-7cea7d1c12d1">1</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_386909a4-0e1d-6825-d9de-26350ba0ca58">BathymetryCoverage</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Annex</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_d4b9bf47-1b58-f1ae-2f02-8b08f47bb95e">1</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_2cdc73ca-9f45-adae-e01d-7cea7d1c12d1">1</semx></fmt-xref-label>
-<table id="_556f5fc0-0bd2-8669-6874-037d1b7aa3ce" semx-id="_556f5fc0-0bd2-8669-6874-037d1b7aa3ce" autonum="A-1">
-<name id="_3bb4504b-831a-ede1-08f2-67147c740633" semx-id="_ea1c2ac8-414c-aef4-95f1-e3418ef0aef5">BathymetryCoverage feature parameters</name><fmt-name id="_e284888d-40ff-6382-0f10-984c3f55b95a"><span class="fmt-caption-label"><span class="fmt-element-name">Table</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">-</span><semx element="autonum" source="_556f5fc0-0bd2-8669-6874-037d1b7aa3ce">1</semx></span><span class="fmt-caption-delim"> — </span><semx element="name" source="_3bb4504b-831a-ede1-08f2-67147c740633">BathymetryCoverage feature parameters</semx></fmt-name><fmt-xref-label><span class="fmt-element-name">Table</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">-</span><semx element="autonum" source="_556f5fc0-0bd2-8669-6874-037d1b7aa3ce">1</semx></fmt-xref-label>
+<p id="_ad356a9f-85e3-61d5-0688-cc86cf73299c" semx-id="_ad356a9f-85e3-61d5-0688-cc86cf73299c">This annex renders the data classification and encoding guide directly from the S-100 Feature Catalogue instance document (<tt>FC/102_3_0_0_FC.XML</tt>) against the published S-100 Feature Catalogue schema (<tt>FC/schema/S100FC.xsd</tt>). The catalogue file is the source of record; the guidance content the catalogue does not carry (primitive, constraint, unit, resolution, remarks) is maintained inline below.</p>
+
+<clause id="_fcd81fba-51ff-ba75-4e79-9ebf3f586f63" obligation="normative" semx-id="_fcd81fba-51ff-ba75-4e79-9ebf3f586f63">
+<title id="_f5274e6e-8fe8-f577-f2d8-eb71058daea3" semx-id="_55d3c9ea-cc83-8503-95f0-a828e6f4dd9d">Features</title><fmt-title depth="2" id="_e6a39fb2-edb1-1665-34f1-145697a0d1b2"><span class="fmt-caption-label"><semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_fcd81fba-51ff-ba75-4e79-9ebf3f586f63">1</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_f5274e6e-8fe8-f577-f2d8-eb71058daea3">Features</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Annex</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_fcd81fba-51ff-ba75-4e79-9ebf3f586f63">1</semx></fmt-xref-label>
+<clause id="_c9c31d55-172f-545f-6bfe-5c7792f93a1c" obligation="normative" semx-id="_c9c31d55-172f-545f-6bfe-5c7792f93a1c">
+<title id="_17cc4923-49bd-64cf-7488-347ff366e10a" semx-id="_26e12aa4-5606-bb23-b656-d85142f9152f">BathymetryCoverage</title><fmt-title depth="3" id="_fa5102da-53b3-d9a2-2ed3-625f1ff3eb96"><span class="fmt-caption-label"><semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_fcd81fba-51ff-ba75-4e79-9ebf3f586f63">1</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_c9c31d55-172f-545f-6bfe-5c7792f93a1c">1</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_17cc4923-49bd-64cf-7488-347ff366e10a">BathymetryCoverage</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Annex</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_fcd81fba-51ff-ba75-4e79-9ebf3f586f63">1</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_c9c31d55-172f-545f-6bfe-5c7792f93a1c">1</semx></fmt-xref-label>
+<table id="_cfad9f5b-11cc-808f-a94e-1e3e2feb770d" semx-id="_cfad9f5b-11cc-808f-a94e-1e3e2feb770d" autonum="A-1">
+<name id="_a26b1866-80d1-ec4c-b683-f007fbb35c1d" semx-id="_ea1c2ac8-414c-aef4-95f1-e3418ef0aef5">BathymetryCoverage feature parameters</name><fmt-name id="_6054896d-a4d0-f3be-f860-149401d5b4c8"><span class="fmt-caption-label"><span class="fmt-element-name">Table</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">-</span><semx element="autonum" source="_cfad9f5b-11cc-808f-a94e-1e3e2feb770d">1</semx></span><span class="fmt-caption-delim"> — </span><semx element="name" source="_a26b1866-80d1-ec4c-b683-f007fbb35c1d">BathymetryCoverage feature parameters</semx></fmt-name><fmt-xref-label><span class="fmt-element-name">Table</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">-</span><semx element="autonum" source="_cfad9f5b-11cc-808f-a94e-1e3e2feb770d">1</semx></fmt-xref-label>
 <tbody><tr id="_2c1be1ce-9257-1b2e-1896-471ab0bbd000" semx-id="_2c1be1ce-9257-1b2e-1896-471ab0bbd000"><td id="_7f7043a1-c548-6584-45e1-e4e277a1fd6c" colspan="4" valign="top" align="left" semx-id="_7f7043a1-c548-6584-45e1-e4e277a1fd6c"><p id="_5f2a8087-ad3b-061c-7757-c5c5273b854a" semx-id="_5f2a8087-ad3b-061c-7757-c5c5273b854a"><strong>Term</strong>: Bathymetry Coverage</p>
 </td>
-</tr><tr id="_96aae102-a6df-d64b-9647-2018542c0b7c" semx-id="_96aae102-a6df-d64b-9647-2018542c0b7c"><td id="_c3bce019-3c72-1b4b-786b-294f85f16abd" colspan="4" valign="top" align="left" semx-id="_c3bce019-3c72-1b4b-786b-294f85f16abd"><p id="_a15bff2d-c977-716c-449c-7ae514904178" semx-id="_a15bff2d-c977-716c-449c-7ae514904178"><strong>IHO Definition</strong>: A set of value items required to define a dataset representing a depth calculation and its associated uncertainty.</p>
+</tr><tr id="_410bc4b2-25b8-7e0c-2479-f400db7d6643" semx-id="_410bc4b2-25b8-7e0c-2479-f400db7d6643"><td id="_9c5002f6-ace8-0d84-39a4-47ae2de42f33" colspan="4" valign="top" align="left" semx-id="_9c5002f6-ace8-0d84-39a4-47ae2de42f33"><p id="_db79fc5b-1727-1d8f-d283-bd1018190ff1" semx-id="_db79fc5b-1727-1d8f-d283-bd1018190ff1"><strong>IHO Definition</strong>: A set of value items required to define a dataset representing an depth calculation and its associated uncertainty.</p>
 </td>
 </tr><tr id="_62a9a1b2-0c19-d992-5ca9-ffc89fc5d408" semx-id="_62a9a1b2-0c19-d992-5ca9-ffc89fc5d408"><td id="_65c61ecd-fc4f-36ab-7a0d-7a896cf234f5" colspan="4" valign="top" align="left" semx-id="_65c61ecd-fc4f-36ab-7a0d-7a896cf234f5"><p id="_5ade3ecc-65ad-cf41-8406-595a9ef5295f" semx-id="_5ade3ecc-65ad-cf41-8406-595a9ef5295f"><strong>Primitive</strong>: S100_IF_GridCoverage</p>
 </td>
@@ -6052,19 +6054,19 @@ sourcecode .nt {
 <th id="_822f48b8-b859-133a-93ed-916b324d5c2a" valign="top" align="left" semx-id="_822f48b8-b859-133a-93ed-916b324d5c2a">Allowable Encoding Value</th>
 <th id="_06fedae9-1c99-78af-7a6b-1d6d8297795f" valign="top" align="left" semx-id="_06fedae9-1c99-78af-7a6b-1d6d8297795f">Type</th>
 <th id="_67ed5a7f-191e-60c0-2381-b0d6e9bc5d16" valign="top" align="left" semx-id="_67ed5a7f-191e-60c0-2381-b0d6e9bc5d16">Multiplicity</th>
-</tr><tr id="_22c2df9d-b26f-55f5-eee1-a4b83b156595" semx-id="_22c2df9d-b26f-55f5-eee1-a4b83b156595"><td id="_93daafdf-6990-d224-69c9-a29104cee710" valign="top" align="left" semx-id="_93daafdf-6990-d224-69c9-a29104cee710"><p id="_ebf14ddd-6e08-1c20-f0bb-dd9101bb4d5a" semx-id="_ebf14ddd-6e08-1c20-f0bb-dd9101bb4d5a">depth</p>
+</tr><tr id="_867f4a33-81ef-55a0-5815-bb23cb88f277" semx-id="_867f4a33-81ef-55a0-5815-bb23cb88f277"><td id="_93daafdf-6990-d224-69c9-a29104cee710" valign="top" align="left" semx-id="_93daafdf-6990-d224-69c9-a29104cee710"><p id="_ebf14ddd-6e08-1c20-f0bb-dd9101bb4d5a" semx-id="_ebf14ddd-6e08-1c20-f0bb-dd9101bb4d5a">depth</p>
 </td>
 <td id="_941d1afb-e268-dbcc-cd6c-d70f754975d2" valign="top" align="left" semx-id="_941d1afb-e268-dbcc-cd6c-d70f754975d2"><p id="_1773efa3-0b69-1fbd-ab0b-4ed1fbcb9a9f" semx-id="_1773efa3-0b69-1fbd-ab0b-4ed1fbcb9a9f">Must be in decimal metres with resolution not to exceed 0.01 metres</p>
 </td>
-<td id="_50b72168-28f0-addc-8b28-c5dc10f1e815" valign="top" align="left" semx-id="_50b72168-28f0-addc-8b28-c5dc10f1e815"><p id="_5327c842-713f-9c03-865d-9768e1bc1157" semx-id="_5327c842-713f-9c03-865d-9768e1bc1157">real (32-bit Float)</p>
+<td id="_10bfdd12-e9aa-5238-0ed2-1131d381f422" valign="top" align="left" semx-id="_10bfdd12-e9aa-5238-0ed2-1131d381f422"><p id="_4c1e8c07-6d3a-0158-1331-c19ec5cc55ec" semx-id="_4c1e8c07-6d3a-0158-1331-c19ec5cc55ec">real</p>
 </td>
 <td id="_7ee8764e-1a3b-43c2-6b2c-7a13a734e75f" valign="top" align="left" semx-id="_7ee8764e-1a3b-43c2-6b2c-7a13a734e75f"><p id="_67e1a445-9a6b-edbc-e1ea-8bdcf843c2d6" semx-id="_67e1a445-9a6b-edbc-e1ea-8bdcf843c2d6">1</p>
 </td>
-</tr><tr id="_da9ab4ef-1029-b2e0-b306-2912332459da" semx-id="_da9ab4ef-1029-b2e0-b306-2912332459da"><td id="_1288ddef-0bd2-fe02-0e78-8df26c930557" valign="top" align="left" semx-id="_1288ddef-0bd2-fe02-0e78-8df26c930557"><p id="_57bbcde4-7b24-1fd4-1124-65db8abf9b56" semx-id="_57bbcde4-7b24-1fd4-1124-65db8abf9b56">uncertainty</p>
+</tr><tr id="_6348d6da-0303-15db-522b-53579f61907d" semx-id="_6348d6da-0303-15db-522b-53579f61907d"><td id="_1288ddef-0bd2-fe02-0e78-8df26c930557" valign="top" align="left" semx-id="_1288ddef-0bd2-fe02-0e78-8df26c930557"><p id="_57bbcde4-7b24-1fd4-1124-65db8abf9b56" semx-id="_57bbcde4-7b24-1fd4-1124-65db8abf9b56">uncertainty</p>
 </td>
 <td id="_f13fe8fe-3277-9414-94bc-a902f25a904f" valign="top" align="left" semx-id="_f13fe8fe-3277-9414-94bc-a902f25a904f"><p id="_0b61c33e-295c-2821-683d-0ebe9eec541f" semx-id="_0b61c33e-295c-2821-683d-0ebe9eec541f">Must be in decimal metres with resolution not to exceed 0.01 metres</p>
 </td>
-<td id="_77010071-1391-a7ea-f839-3eeb7624b933" valign="top" align="left" semx-id="_77010071-1391-a7ea-f839-3eeb7624b933"><p id="_fc2cf05c-0ddc-4001-3d2f-0ceb881ac657" semx-id="_fc2cf05c-0ddc-4001-3d2f-0ceb881ac657">real (32-bit Float)</p>
+<td id="_338a3bfb-691f-0cc7-d7ce-ce5d4a7cbb0c" valign="top" align="left" semx-id="_338a3bfb-691f-0cc7-d7ce-ce5d4a7cbb0c"><p id="_519e2a55-6dc6-cdf6-90b0-fe02068cafd4" semx-id="_519e2a55-6dc6-cdf6-90b0-fe02068cafd4">real</p>
 </td>
 <td id="_b4bf38d9-29f8-fb52-14cd-f2ede01146ed" valign="top" align="left" semx-id="_b4bf38d9-29f8-fb52-14cd-f2ede01146ed"><p id="_288d4c05-d3c9-4cc3-9e23-85d6f2fb6d6f" semx-id="_288d4c05-d3c9-4cc3-9e23-85d6f2fb6d6f">0..1</p>
 </td>
@@ -6072,10 +6074,10 @@ sourcecode .nt {
 </table>
 </clause>
 
-<clause id="_f0bfa586-619b-88f4-f463-8c502fc4249b" obligation="normative" semx-id="_f0bfa586-619b-88f4-f463-8c502fc4249b">
-<title id="_ee783ae8-353d-dfff-a382-496d48b1c5fa" semx-id="_c70fdca5-5ec9-dbec-f86f-54c58e645d51">QualityOfBathymetryCoverage</title><fmt-title depth="3" id="_87608b69-ac15-ebdd-ce09-f9e934adba36"><span class="fmt-caption-label"><semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_d4b9bf47-1b58-f1ae-2f02-8b08f47bb95e">1</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_f0bfa586-619b-88f4-f463-8c502fc4249b">2</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_ee783ae8-353d-dfff-a382-496d48b1c5fa">QualityOfBathymetryCoverage</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Annex</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_d4b9bf47-1b58-f1ae-2f02-8b08f47bb95e">1</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_f0bfa586-619b-88f4-f463-8c502fc4249b">2</semx></fmt-xref-label>
-<table id="_addf5190-d0ac-8e72-3731-5a7af318a5a4" semx-id="_addf5190-d0ac-8e72-3731-5a7af318a5a4" autonum="A-2">
-<name id="_a220a694-0fe5-6207-1e61-f74779dc2fdf" semx-id="_a038f5a8-f9de-f36f-2fc2-ec9186fa249a">QualityOfBathymetryCoverage feature parameters</name><fmt-name id="_c10211da-9c55-62fb-ba34-707942351391"><span class="fmt-caption-label"><span class="fmt-element-name">Table</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">-</span><semx element="autonum" source="_addf5190-d0ac-8e72-3731-5a7af318a5a4">2</semx></span><span class="fmt-caption-delim"> — </span><semx element="name" source="_a220a694-0fe5-6207-1e61-f74779dc2fdf">QualityOfBathymetryCoverage feature parameters</semx></fmt-name><fmt-xref-label><span class="fmt-element-name">Table</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">-</span><semx element="autonum" source="_addf5190-d0ac-8e72-3731-5a7af318a5a4">2</semx></fmt-xref-label>
+<clause id="_5f1475a8-b59b-b0f1-1bed-e4859858279b" obligation="normative" semx-id="_5f1475a8-b59b-b0f1-1bed-e4859858279b">
+<title id="_c9b8c91d-3088-9ee0-7b05-db571334be22" semx-id="_c70fdca5-5ec9-dbec-f86f-54c58e645d51">QualityOfBathymetryCoverage</title><fmt-title depth="3" id="_8a055719-38ba-6378-b56f-ef79d7eb5d01"><span class="fmt-caption-label"><semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_fcd81fba-51ff-ba75-4e79-9ebf3f586f63">1</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_5f1475a8-b59b-b0f1-1bed-e4859858279b">2</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_c9b8c91d-3088-9ee0-7b05-db571334be22">QualityOfBathymetryCoverage</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Annex</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_fcd81fba-51ff-ba75-4e79-9ebf3f586f63">1</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_5f1475a8-b59b-b0f1-1bed-e4859858279b">2</semx></fmt-xref-label>
+<table id="_927b419e-9389-9687-0539-2480c54cbe51" semx-id="_927b419e-9389-9687-0539-2480c54cbe51" autonum="A-2">
+<name id="_0cf58b2e-5ac5-258c-de72-374d940d3969" semx-id="_a038f5a8-f9de-f36f-2fc2-ec9186fa249a">QualityOfBathymetryCoverage feature parameters</name><fmt-name id="_8c54d31e-2be3-957c-df0a-b0011ea0d078"><span class="fmt-caption-label"><span class="fmt-element-name">Table</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">-</span><semx element="autonum" source="_927b419e-9389-9687-0539-2480c54cbe51">2</semx></span><span class="fmt-caption-delim"> — </span><semx element="name" source="_0cf58b2e-5ac5-258c-de72-374d940d3969">QualityOfBathymetryCoverage feature parameters</semx></fmt-name><fmt-xref-label><span class="fmt-element-name">Table</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">-</span><semx element="autonum" source="_927b419e-9389-9687-0539-2480c54cbe51">2</semx></fmt-xref-label>
 <tbody><tr id="_3cef9e50-6536-dbd1-7db1-38dcb0dd9a34" semx-id="_3cef9e50-6536-dbd1-7db1-38dcb0dd9a34"><td id="_8a1f0936-49c0-9ea0-9fd8-943fa21c81aa" colspan="4" valign="top" align="left" semx-id="_8a1f0936-49c0-9ea0-9fd8-943fa21c81aa"><p id="_5c6731ed-5fdf-2d8f-81ac-8de1791e5780" semx-id="_5c6731ed-5fdf-2d8f-81ac-8de1791e5780"><strong>Term</strong>: Quality Of Bathymetry Coverage.</p>
 </td>
 </tr><tr id="_81e1baed-3a98-7380-0589-2e682c59f6f8" semx-id="_81e1baed-3a98-7380-0589-2e682c59f6f8"><td id="_2e08df82-dd45-6302-219f-c41d06fa1554" colspan="4" valign="top" align="left" semx-id="_2e08df82-dd45-6302-219f-c41d06fa1554"><p id="_0ce46b8e-0a04-b928-0e19-7ac4191d7a4c" semx-id="_0ce46b8e-0a04-b928-0e19-7ac4191d7a4c"><strong>IHO Definition</strong>: A set of references to value records that provide localised information about depth, uncertainties, and bathymetry coverage metadata.</p>
@@ -6086,11 +6088,11 @@ sourcecode .nt {
 <th id="_5ac6e13a-cdf3-0ad6-d9a6-cc548313522d" valign="top" align="left" semx-id="_5ac6e13a-cdf3-0ad6-d9a6-cc548313522d">Constraint</th>
 <th id="_2691db12-36b3-e033-4865-f2ba25d8cec1" valign="top" align="left" semx-id="_2691db12-36b3-e033-4865-f2ba25d8cec1">Type</th>
 <th id="_61d0c820-ee90-99ed-8512-b67baa15e705" valign="top" align="left" semx-id="_61d0c820-ee90-99ed-8512-b67baa15e705">Multiplicity</th>
-</tr><tr id="_218289cc-e453-0eae-bbbf-5976a56c99ea" semx-id="_218289cc-e453-0eae-bbbf-5976a56c99ea"><td id="_5b473672-ce8a-86b5-8e29-8125cf2b03de" valign="top" align="left" semx-id="_5b473672-ce8a-86b5-8e29-8125cf2b03de"><p id="_80cf4f89-24c0-1503-1072-868ceae914bb" semx-id="_80cf4f89-24c0-1503-1072-868ceae914bb">iD</p>
+</tr><tr id="_6ad1c4d2-8288-a805-ce45-9955e8b8a511" semx-id="_6ad1c4d2-8288-a805-ce45-9955e8b8a511"><td id="_5b473672-ce8a-86b5-8e29-8125cf2b03de" valign="top" align="left" semx-id="_5b473672-ce8a-86b5-8e29-8125cf2b03de"><p id="_80cf4f89-24c0-1503-1072-868ceae914bb" semx-id="_80cf4f89-24c0-1503-1072-868ceae914bb">iD</p>
 </td>
 <td id="_51e2d39b-0088-ff2f-671d-a0abaecaf204" valign="top" align="left" semx-id="_51e2d39b-0088-ff2f-671d-a0abaecaf204"><p id="_b0e4bcde-2752-34e8-93b4-31e714a8db7d" semx-id="_b0e4bcde-2752-34e8-93b4-31e714a8db7d">Each record must have a unique identifier.</p>
 </td>
-<td id="_260a9145-4b23-5767-f9ae-8541c7b8792e" valign="top" align="left" semx-id="_260a9145-4b23-5767-f9ae-8541c7b8792e"><p id="_de6b3e3c-83a1-432a-ac76-bb875270f3ca" semx-id="_de6b3e3c-83a1-432a-ac76-bb875270f3ca">unsigned 32-bit Integer</p>
+<td id="_8a9b5c97-1cd5-4726-d8f6-38794a4023e0" valign="top" align="left" semx-id="_8a9b5c97-1cd5-4726-d8f6-38794a4023e0"><p id="_acdd5e84-f7ca-db7f-4560-bc442b3784f4" semx-id="_acdd5e84-f7ca-db7f-4560-bc442b3784f4">integer</p>
 </td>
 <td id="_71f48edd-5b60-37a3-3680-7f7fe6ed29e6" valign="top" align="left" semx-id="_71f48edd-5b60-37a3-3680-7f7fe6ed29e6"><p id="_f6684359-3125-9341-0539-77cbc385e683" semx-id="_f6684359-3125-9341-0539-77cbc385e683">1</p>
 </td>
@@ -6099,13 +6101,13 @@ sourcecode .nt {
 </clause>
 </clause>
 
-<clause id="_5f347f5f-b216-2a42-eb4b-060e8bb1e343" obligation="normative" semx-id="_5f347f5f-b216-2a42-eb4b-060e8bb1e343">
-<title id="_d02d8788-7a29-24e6-a570-6410620aec46" semx-id="_c39b538a-2849-bc26-cbae-21379be3faf4">Feature Attributes</title><fmt-title depth="2" id="_403174b6-30f3-4d31-2dfb-ed122739a355"><span class="fmt-caption-label"><semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_5f347f5f-b216-2a42-eb4b-060e8bb1e343">2</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_d02d8788-7a29-24e6-a570-6410620aec46">Feature Attributes</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Annex</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_5f347f5f-b216-2a42-eb4b-060e8bb1e343">2</semx></fmt-xref-label>
-<clause id="_470d62cd-fd6b-9886-7052-36131587c773" obligation="normative" semx-id="_470d62cd-fd6b-9886-7052-36131587c773">
-<title id="_17cc4923-49bd-64cf-7488-347ff366e10a" semx-id="_299a0191-b182-e0e2-946c-060a0167119d">BathymetryCoverage</title><fmt-title depth="3" id="_74c9add2-cdf4-7014-b648-1350aa9ffb8e"><span class="fmt-caption-label"><semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_5f347f5f-b216-2a42-eb4b-060e8bb1e343">2</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_470d62cd-fd6b-9886-7052-36131587c773">1</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_17cc4923-49bd-64cf-7488-347ff366e10a">BathymetryCoverage</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Annex</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_5f347f5f-b216-2a42-eb4b-060e8bb1e343">2</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_470d62cd-fd6b-9886-7052-36131587c773">1</semx></fmt-xref-label>
-<table id="_e5cd042b-99e9-ef66-1718-254298332940" semx-id="_e5cd042b-99e9-ef66-1718-254298332940" autonum="A-3">
-<name id="_edf91cff-b253-4104-88e8-aafc0137ce18" semx-id="_05b2997e-886d-45f6-09eb-dcea3ec5120f">BathymetryCoverage feature attribute parameters</name><fmt-name id="_d20b963c-ecbc-f633-7f10-9ccbc6ce8ce8"><span class="fmt-caption-label"><span class="fmt-element-name">Table</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">-</span><semx element="autonum" source="_e5cd042b-99e9-ef66-1718-254298332940">3</semx></span><span class="fmt-caption-delim"> — </span><semx element="name" source="_edf91cff-b253-4104-88e8-aafc0137ce18">BathymetryCoverage feature attribute parameters</semx></fmt-name><fmt-xref-label><span class="fmt-element-name">Table</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">-</span><semx element="autonum" source="_e5cd042b-99e9-ef66-1718-254298332940">3</semx></fmt-xref-label>
-<tbody><tr id="_d3b103e8-322f-5c9e-9d8f-2c884c906864" semx-id="_d3b103e8-322f-5c9e-9d8f-2c884c906864"><td id="_b48e0a33-4bd3-0fe5-d685-5ccb79ab44dd" valign="top" align="left" semx-id="_b48e0a33-4bd3-0fe5-d685-5ccb79ab44dd"><p id="_83d05969-5c84-2d9d-b21e-d57ccb11d4f1" semx-id="_83d05969-5c84-2d9d-b21e-d57ccb11d4f1">IHO Definition: <strong>depth</strong>. The vertical distance from a given water level to the bottom [<eref type="inline" bibitemid="iho-s32" citeas="S-32" id="_b63afcd4-9eca-7623-3816-5f3e08a2033b"/><semx element="eref" source="_b63afcd4-9eca-7623-3816-5f3e08a2033b"><fmt-xref type="inline" target="iho-s32">S-32</fmt-xref></semx>].</p>
+<clause id="_21f0c0a4-21ff-7f81-7b36-c40199509e47" obligation="normative" semx-id="_21f0c0a4-21ff-7f81-7b36-c40199509e47">
+<title id="_51a4cc11-f82c-1d5f-5322-5798880fef1a" semx-id="_c39b538a-2849-bc26-cbae-21379be3faf4">Feature Attributes</title><fmt-title depth="2" id="_5e491bc0-2244-6da2-d969-6785a4e49b1e"><span class="fmt-caption-label"><semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_21f0c0a4-21ff-7f81-7b36-c40199509e47">2</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_51a4cc11-f82c-1d5f-5322-5798880fef1a">Feature Attributes</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Annex</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_21f0c0a4-21ff-7f81-7b36-c40199509e47">2</semx></fmt-xref-label>
+<clause id="_6ad580fa-6a24-489a-1cd7-06492b1c1a29" obligation="normative" semx-id="_6ad580fa-6a24-489a-1cd7-06492b1c1a29">
+<title id="_5d583e5d-6b23-7aec-808d-cf7c87658153" semx-id="_299a0191-b182-e0e2-946c-060a0167119d">BathymetryCoverage</title><fmt-title depth="3" id="_db8c0c25-78a5-a87a-c4f5-ae436fad9663"><span class="fmt-caption-label"><semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_21f0c0a4-21ff-7f81-7b36-c40199509e47">2</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_6ad580fa-6a24-489a-1cd7-06492b1c1a29">1</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_5d583e5d-6b23-7aec-808d-cf7c87658153">BathymetryCoverage</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Annex</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_21f0c0a4-21ff-7f81-7b36-c40199509e47">2</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_6ad580fa-6a24-489a-1cd7-06492b1c1a29">1</semx></fmt-xref-label>
+<table id="_a7f2cd52-934f-eea3-e7eb-b58a825ffd84" semx-id="_a7f2cd52-934f-eea3-e7eb-b58a825ffd84" autonum="A-3">
+<name id="_0a79ba75-c086-9289-2a18-e47b4d5e7952" semx-id="_05b2997e-886d-45f6-09eb-dcea3ec5120f">BathymetryCoverage feature attribute parameters</name><fmt-name id="_6fb09e4e-2ea2-3d05-36f6-80240b34ed65"><span class="fmt-caption-label"><span class="fmt-element-name">Table</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">-</span><semx element="autonum" source="_a7f2cd52-934f-eea3-e7eb-b58a825ffd84">3</semx></span><span class="fmt-caption-delim"> — </span><semx element="name" source="_0a79ba75-c086-9289-2a18-e47b4d5e7952">BathymetryCoverage feature attribute parameters</semx></fmt-name><fmt-xref-label><span class="fmt-element-name">Table</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">-</span><semx element="autonum" source="_a7f2cd52-934f-eea3-e7eb-b58a825ffd84">3</semx></fmt-xref-label>
+<tbody><tr id="_265556b1-e75c-3839-f7c2-967de6c39b57" semx-id="_265556b1-e75c-3839-f7c2-967de6c39b57"><td id="_6cf6f559-c481-882f-0687-5c57ddb015df" valign="top" align="left" semx-id="_6cf6f559-c481-882f-0687-5c57ddb015df"><p id="_32ae8769-b89b-fbd0-eefb-9d044a72256e" semx-id="_32ae8769-b89b-fbd0-eefb-9d044a72256e">IHO Definition: <strong>depth</strong>. The vertical distance from a given water level to the bottom.</p>
 </td>
 </tr><tr id="_82881fd0-96c3-3a88-a957-282dba91411c" semx-id="_82881fd0-96c3-3a88-a957-282dba91411c"><td id="_231936b5-193c-9d79-56a0-a92f0ab0f3e4" valign="top" align="left" semx-id="_231936b5-193c-9d79-56a0-a92f0ab0f3e4"><p id="_5aa9ba47-1f9f-90ff-abaa-b6e60a688fbf" semx-id="_5aa9ba47-1f9f-90ff-abaa-b6e60a688fbf">Unit: metres</p>
 </td>
@@ -6113,11 +6115,11 @@ sourcecode .nt {
 </td>
 </tr><tr id="_f3f2e592-4174-49dd-e023-e4cd2aa1f2af" semx-id="_f3f2e592-4174-49dd-e023-e4cd2aa1f2af"><td id="_bea14f4b-4326-3684-b13f-f8e6ba6dca1b" valign="top" align="left" semx-id="_bea14f4b-4326-3684-b13f-f8e6ba6dca1b"><p id="_f4931485-617a-a2c8-edd7-32c637221cd5" semx-id="_f4931485-617a-a2c8-edd7-32c637221cd5">Remarks:</p>
 
-<ul id="_9c9c2526-57d1-6762-ff7a-36870b947b65" semx-id="_9c9c2526-57d1-6762-ff7a-36870b947b65"><li id="_c384737f-4538-1953-fc64-8f2be2e1077d"><fmt-name id="_eb54a3d1-9ac7-200b-1a42-7e3ccaa241dd"><semx element="autonum" source="_c384737f-4538-1953-fc64-8f2be2e1077d">•</semx></fmt-name><p id="_1eccbd3f-8373-3e38-8200-5ab4664563a9" semx-id="_1eccbd3f-8373-3e38-8200-5ab4664563a9">Drying heights (drying depths) are indicated by a negative value.</p>
+<ul id="_9c9c2526-57d1-6762-ff7a-36870b947b65" semx-id="_9c9c2526-57d1-6762-ff7a-36870b947b65"><li id="_2501abfb-6bf7-315f-e447-98443f5fd961"><fmt-name id="_9dc924f1-cc2d-8913-bfa9-66de72174b2f"><semx element="autonum" source="_2501abfb-6bf7-315f-e447-98443f5fd961">•</semx></fmt-name><p id="_1eccbd3f-8373-3e38-8200-5ab4664563a9" semx-id="_1eccbd3f-8373-3e38-8200-5ab4664563a9">Drying heights (drying depths) are indicated by a negative value.</p>
 </li>
 </ul>
 </td>
-</tr><tr id="_0714bfe2-8ed7-12ab-c8f5-5e6f3f365939" semx-id="_0714bfe2-8ed7-12ab-c8f5-5e6f3f365939"><td id="_5106c07f-ce97-a7cf-2376-2a6e875ffd03" valign="top" align="left" semx-id="_5106c07f-ce97-a7cf-2376-2a6e875ffd03"><p id="_ca25cb7a-7303-586e-d824-beeb1e5cce40" semx-id="_ca25cb7a-7303-586e-d824-beeb1e5cce40">IHO Definition: <strong>uncertainty</strong>. Estimate characterising the range of values within which the true value of a measurement is expected to lie as defined within a particular confidence level. It is expressed as a positive value.</p>
+</tr><tr id="_02b7a33f-f7d7-9b56-1d71-5ed6a2539088" semx-id="_02b7a33f-f7d7-9b56-1d71-5ed6a2539088"><td id="_c771357c-a29a-5589-f933-e66cb557e89b" valign="top" align="left" semx-id="_c771357c-a29a-5589-f933-e66cb557e89b"><p id="_c516a85b-833b-d8cc-8b18-703f2eb0dc1b" semx-id="_c516a85b-833b-d8cc-8b18-703f2eb0dc1b">IHO Definition: <strong>uncertainty</strong>. The interval (about a given value) that will contain the true value of the measurement at a specific confidence level.</p>
 </td>
 </tr><tr id="_7583b6af-1ebe-aead-1daa-c384c29c2c70" semx-id="_7583b6af-1ebe-aead-1daa-c384c29c2c70"><td id="_76aedb84-3e52-0dfe-e101-e917e2b5fca7" valign="top" align="left" semx-id="_76aedb84-3e52-0dfe-e101-e917e2b5fca7"><p id="_71b151de-7525-a91c-20a4-2e44d0e46531" semx-id="_71b151de-7525-a91c-20a4-2e44d0e46531">Unit: metres</p>
 </td>
@@ -6125,9 +6127,9 @@ sourcecode .nt {
 </td>
 </tr><tr id="_f0a4772e-f5ad-38bf-b711-b4b1f1b78611" semx-id="_f0a4772e-f5ad-38bf-b711-b4b1f1b78611"><td id="_19b91ba3-8764-0573-1f72-59ab00ff0b4c" valign="top" align="left" semx-id="_19b91ba3-8764-0573-1f72-59ab00ff0b4c"><p id="_1a9448f6-b971-d869-6c86-3e4c8d98bf06" semx-id="_1a9448f6-b971-d869-6c86-3e4c8d98bf06">Remarks:</p>
 
-<ul id="_8b10b2d2-a8dc-d72a-1785-463759e7d2f7" semx-id="_8b10b2d2-a8dc-d72a-1785-463759e7d2f7"><li id="_4e31e0b5-d081-220c-22ba-aa6ca42c1d03"><fmt-name id="_19529501-adce-ef4a-afa7-6526102a4a3f"><semx element="autonum" source="_4e31e0b5-d081-220c-22ba-aa6ca42c1d03">•</semx></fmt-name><p id="_0dd74869-17a3-48b5-99d3-5f05c17a2550" semx-id="_0dd74869-17a3-48b5-99d3-5f05c17a2550">Represents a +/- value defining the possible range of associated depth.</p>
+<ul id="_8b10b2d2-a8dc-d72a-1785-463759e7d2f7" semx-id="_8b10b2d2-a8dc-d72a-1785-463759e7d2f7"><li id="_88ace143-7f61-1326-6465-ef65d865fb81"><fmt-name id="_ec95ea10-986f-d485-7c62-bb811dc1b758"><semx element="autonum" source="_88ace143-7f61-1326-6465-ef65d865fb81">•</semx></fmt-name><p id="_0dd74869-17a3-48b5-99d3-5f05c17a2550" semx-id="_0dd74869-17a3-48b5-99d3-5f05c17a2550">Represents a +/- value defining the possible range of associated depth.</p>
 </li>
-<li id="_f1e7aaa1-cd8f-68ff-6ecb-80a49f3d08da"><fmt-name id="_745b167d-fbbb-77fd-e625-88c97d453149"><semx element="autonum" source="_f1e7aaa1-cd8f-68ff-6ecb-80a49f3d08da">•</semx></fmt-name><p id="_95921f36-b0eb-86d6-042e-f55a035e81e9" semx-id="_95921f36-b0eb-86d6-042e-f55a035e81e9">Expressed as a positive number.</p>
+<li id="_86145c26-7bf3-f272-6df9-dcf0ed5904c0"><fmt-name id="_91cd93c4-a117-11bc-37cc-1d83e01ef40a"><semx element="autonum" source="_86145c26-7bf3-f272-6df9-dcf0ed5904c0">•</semx></fmt-name><p id="_95921f36-b0eb-86d6-042e-f55a035e81e9" semx-id="_95921f36-b0eb-86d6-042e-f55a035e81e9">Expressed as a positive number.</p>
 </li>
 </ul>
 </td>
@@ -6135,11 +6137,11 @@ sourcecode .nt {
 </table>
 </clause>
 
-<clause id="_3201775f-f93f-4304-606b-4520caa8519a" obligation="normative" semx-id="_3201775f-f93f-4304-606b-4520caa8519a">
-<title id="_c9b8c91d-3088-9ee0-7b05-db571334be22" semx-id="_94ca8e26-96d2-d84b-8fb9-b4c5943237d1">QualityOfBathymetryCoverage</title><fmt-title depth="3" id="_a83d1a78-1d4a-e6d4-7409-49264b5e4a0b"><span class="fmt-caption-label"><semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_5f347f5f-b216-2a42-eb4b-060e8bb1e343">2</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_3201775f-f93f-4304-606b-4520caa8519a">2</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_c9b8c91d-3088-9ee0-7b05-db571334be22">QualityOfBathymetryCoverage</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Annex</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_5f347f5f-b216-2a42-eb4b-060e8bb1e343">2</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_3201775f-f93f-4304-606b-4520caa8519a">2</semx></fmt-xref-label>
-<table id="_6a73cdb2-cdd8-23c4-61e7-15cedf60ae88" semx-id="_6a73cdb2-cdd8-23c4-61e7-15cedf60ae88" autonum="A-4">
-<name id="_53e39900-ae6f-29fc-6441-7bbb3499b69d" semx-id="_97ec2bc6-d338-ad4b-e59a-c5bb22781861">QualityOfBathymetryCoverage feature attribute parameters</name><fmt-name id="_0310f2bd-e7e8-06cd-6df1-d853f3bfecb4"><span class="fmt-caption-label"><span class="fmt-element-name">Table</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">-</span><semx element="autonum" source="_6a73cdb2-cdd8-23c4-61e7-15cedf60ae88">4</semx></span><span class="fmt-caption-delim"> — </span><semx element="name" source="_53e39900-ae6f-29fc-6441-7bbb3499b69d">QualityOfBathymetryCoverage feature attribute parameters</semx></fmt-name><fmt-xref-label><span class="fmt-element-name">Table</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">-</span><semx element="autonum" source="_6a73cdb2-cdd8-23c4-61e7-15cedf60ae88">4</semx></fmt-xref-label>
-<tbody><tr id="_e72eada6-d7f6-af1f-fedc-512817dcabdf" semx-id="_e72eada6-d7f6-af1f-fedc-512817dcabdf"><td id="_e2609989-b051-2325-b1aa-21f55074f41d" valign="top" align="left" semx-id="_e2609989-b051-2325-b1aa-21f55074f41d"><p id="_3d5d1704-04de-b64d-56ab-174d93e06500" semx-id="_3d5d1704-04de-b64d-56ab-174d93e06500">IHO Definition: <strong>iD</strong>. Meta data record identifier for QualityOfBathymetryCoverage</p>
+<clause id="_d2624a22-0821-a94b-9e7d-4d5e2396d63b" obligation="normative" semx-id="_d2624a22-0821-a94b-9e7d-4d5e2396d63b">
+<title id="_c7efe6d5-14ef-e28b-88bc-5bf2624adb8e" semx-id="_94ca8e26-96d2-d84b-8fb9-b4c5943237d1">QualityOfBathymetryCoverage</title><fmt-title depth="3" id="_3e66b964-97f5-6cd6-4f87-ae1c1d107948"><span class="fmt-caption-label"><semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_21f0c0a4-21ff-7f81-7b36-c40199509e47">2</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_d2624a22-0821-a94b-9e7d-4d5e2396d63b">2</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_c7efe6d5-14ef-e28b-88bc-5bf2624adb8e">QualityOfBathymetryCoverage</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Annex</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_21f0c0a4-21ff-7f81-7b36-c40199509e47">2</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_d2624a22-0821-a94b-9e7d-4d5e2396d63b">2</semx></fmt-xref-label>
+<table id="_d7c95923-9ab6-4dfa-612d-414f87c755af" semx-id="_d7c95923-9ab6-4dfa-612d-414f87c755af" autonum="A-4">
+<name id="_efd128c2-349a-6974-8b25-ced2dbf490cc" semx-id="_97ec2bc6-d338-ad4b-e59a-c5bb22781861">QualityOfBathymetryCoverage feature attribute parameters</name><fmt-name id="_2581bb38-a0d6-8544-239a-9ebd1cbd86ca"><span class="fmt-caption-label"><span class="fmt-element-name">Table</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">-</span><semx element="autonum" source="_d7c95923-9ab6-4dfa-612d-414f87c755af">4</semx></span><span class="fmt-caption-delim"> — </span><semx element="name" source="_efd128c2-349a-6974-8b25-ced2dbf490cc">QualityOfBathymetryCoverage feature attribute parameters</semx></fmt-name><fmt-xref-label><span class="fmt-element-name">Table</span> <semx element="autonum" source="annex-data-classification-and-encoding-guide">A</semx><span class="fmt-autonum-delim">-</span><semx element="autonum" source="_d7c95923-9ab6-4dfa-612d-414f87c755af">4</semx></fmt-xref-label>
+<tbody><tr id="_5461b3a1-ac02-f23d-bdc4-60a575242f19" semx-id="_5461b3a1-ac02-f23d-bdc4-60a575242f19"><td id="_c098d1cb-caab-7e1f-7fc5-7846cd244ecc" valign="top" align="left" semx-id="_c098d1cb-caab-7e1f-7fc5-7846cd244ecc"><p id="_c806c579-8da2-7767-cd42-2d29b4693f72" semx-id="_c806c579-8da2-7767-cd42-2d29b4693f72">IHO Definition: <strong>iD</strong>. Meta data record identifier for QualityOfBathymetric Coverage</p>
 </td>
 </tr><tr id="_3efc3ac8-d31a-a13c-9c70-ea9666291b8a" semx-id="_3efc3ac8-d31a-a13c-9c70-ea9666291b8a"><td id="_f6a9300a-1bc1-9ee3-08bd-63de207c4ae4" valign="top" align="left" semx-id="_f6a9300a-1bc1-9ee3-08bd-63de207c4ae4"><p id="_acb40cbb-7c70-cbcd-9588-054728ea3d2d" semx-id="_acb40cbb-7c70-cbcd-9588-054728ea3d2d">Unit:</p>
 </td>

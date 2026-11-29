@@ -1,5 +1,5 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<metanorma xmlns="https://www.metanorma.org/ns/standoc" type="semantic" version="1.4.8" schema-version="v2.3.0" flavor="iho">
+<metanorma xmlns="https://www.metanorma.org/ns/standoc" type="semantic" version="1.4.11" schema-version="v2.3.0" flavor="iho">
 <bibdata type="standard">
 <title language="en" type="main">Bathymetric Surface Product Specification</title>
 <docidentifier primary="true" type="IHO">S-102</docidentifier><docnumber>102</docnumber><date type="published"><on>2024-12</on></date><contributor><role type="author"/><organization>
@@ -196,7 +196,7 @@
 </table>
 </clause></preface><sections>
 
-<clause id="_349d566a-0bde-5d7f-a4fd-2ad2533fb162" anchor="sec-overview" obligation="normative">
+<clause id="_d73814d2-d799-b6ad-9201-6bf1623763b7" anchor="sec-overview" obligation="normative">
 <title id="_6a13218d-655a-ce5a-a75b-2a8f4a2affc3">Overview</title>
 <p id="_63d21965-446c-02b9-fecb-699d6e8faa7a">With the advent of electronic navigation and the technological progress of surveying systems and production capabilities, the ability to enhance maritime navigation with the portrayal of high-resolution bathymetry has become a requirement. The provision and utilization of such data in a standardized format is essential to support the safe and precise navigation of marine vessels, and furthermore an important basis for many other maritime applications.</p>
 
@@ -205,10 +205,10 @@
 <p id="_b83bc247-8615-c795-0bf2-b55449a37e69">This document describes an S-100 compliant product specification for a bathymetric surface product. Incorporating aspects of the navigation surface concept <eref type="inline" bibitemid="NavigationSurface" citeas="The Navigation Surface"><display-text>[Smith et al, 2002]</display-text></eref>, an S-102 bathymetric surface product is a digital elevation model which represents the seafloor in a regular grid structure. It can be used alone or as an important element/source for future S-100 conformant ECDIS navigation. The product specification is based on the IHO S-100 framework specification and the ISO 19100 series of standards. It comprises the content model (spatial structure and metadata), encoding structure, portrayal and exchange file format for a bathymetric surface product.</p>
 </clause>
 
-<references id="_1ff7f1fa-21ac-51d2-1d32-fbb34572d144" normative="true" obligation="informative">
+<references id="_aa735420-6f65-9428-680c-892ec7d2eed3" normative="true" obligation="informative">
 <title id="_72654c3d-2b1e-ad22-df33-e3b55e043dfd">References</title>
-<bibitem id="_81e0864a-d890-3579-b553-ec88b8f2c6e5" type="standard" schema-version="v1.5.6" anchor="iho-s100">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_85a27883-9ed3-f9ed-897e-763450c0bbf6" type="standard" schema-version="v1.5.6" anchor="iho-s100">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" type="main">IHO Universal Hydrographic Data Model</title>
 
@@ -285,11 +285,11 @@
     <formattedPlace>Monaco</formattedPlace>
   </place>
   <validity>
-    <validityBegins>2024-06-07T00:00:00Z</validityBegins>
+    <validityBegins>2024-06-07</validityBegins>
   </validity>
 </bibitem>
-<bibitem id="_cf7c9847-d772-cd00-2e62-1574f9ec2fc1" type="standard" schema-version="v1.5.6" anchor="iho-s44">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_9a1bc966-e3fc-97df-ec00-952c79f7eae1" type="standard" schema-version="v1.5.6" anchor="iho-s44">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" type="main">IHO Standards for Hydrographic Surveys</title>
 
@@ -377,11 +377,11 @@
     <formattedPlace>Monaco</formattedPlace>
   </place>
   <validity>
-    <validityBegins>2024-10-01T00:00:00Z</validityBegins>
+    <validityBegins>2024-10-01</validityBegins>
   </validity>
 </bibitem>
-<bibitem id="_d2fd21a2-3fde-8107-ae78-1948a31402d3" type="standard" schema-version="v1.5.6" anchor="iho-s4">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_50fac3a3-edd6-23a2-4d10-c7da9e6cec6a" type="standard" schema-version="v1.5.6" anchor="iho-s4">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" type="main">Regulations for International (INT) Charts and Chart Specifications of the IHO</title>
 
@@ -536,11 +536,11 @@
     <formattedPlace>Monaco</formattedPlace>
   </place>
   <validity>
-    <validityBegins>2026-03-01T00:00:00Z</validityBegins>
+    <validityBegins>2026-03-01</validityBegins>
   </validity>
 </bibitem>
-<bibitem id="_97306f1c-54a3-50bf-00ad-95e2ab86a464" type="standard" schema-version="v1.5.6" anchor="iho-s32">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_77258af4-77fd-d858-e201-afc4215a398b" type="standard" schema-version="v1.5.6" anchor="iho-s32">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" type="main">Hydrographic Dictionary — Glossary of ECDIS Related Terms</title>
 
@@ -627,11 +627,11 @@
     <formattedPlace>Monaco</formattedPlace>
   </place>
   <validity>
-    <validityBegins>1994-01-01T00:00:00Z</validityBegins>
+    <validityBegins>1994-01-01</validityBegins>
   </validity>
 </bibitem>
-<bibitem id="_3ebf1b36-0370-6a2c-93e2-55eebe110cab" type="standard" schema-version="v1.5.6" anchor="iso-8601">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_d53c96e6-39da-309d-e3ce-9dad5af03f21" type="standard" schema-version="v1.5.6" anchor="iso-8601">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Data elements and interchange formats</title>
 
@@ -746,8 +746,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_39eaf99f-edeb-b053-28f1-07c12a5e8650" type="standard" schema-version="v1.5.6" anchor="iso-639-2">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_29c693ae-cc27-2904-d494-f8352c32365c" type="standard" schema-version="v1.5.6" anchor="iso-639-2">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-main">Codes for the representation of names of languages</title>
 
@@ -836,8 +836,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_a3767388-6947-d1f2-a2e6-2c37d0efff07" type="standard" schema-version="v1.5.6" anchor="iso-19103">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_71ad2f27-b021-b9c8-960e-394cbd97a052" type="standard" schema-version="v1.5.6" anchor="iso-19103">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -936,8 +936,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_e665d12b-274d-28f7-7d9d-dee0d3e49a65" type="standard" schema-version="v1.5.6" anchor="iso-19111">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_c12cbfe5-b03d-b29c-a948-de8a7f57532b" type="standard" schema-version="v1.5.6" anchor="iso-19111">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1044,8 +1044,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_18f47833-82d4-0bfa-b590-f8300389611c" type="standard" schema-version="v1.5.6" anchor="iso-19115-1">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_eeddddfe-b802-0243-6108-a25ec3ce02dd" type="standard" schema-version="v1.5.6" anchor="iso-19115-1">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1147,8 +1147,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_a344bbce-8dfb-02a4-a15e-8628cb3a27ef" type="standard" schema-version="v1.5.6" anchor="iso-19115-2">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_f05b8dd0-40d0-03cd-e605-a337c6669be7" type="standard" schema-version="v1.5.6" anchor="iso-19115-2">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1244,8 +1244,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_128ebf95-9087-5c08-8666-c9642c9ebce4" type="standard" schema-version="v1.5.6" anchor="iso-19115-3">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_9b453dcb-d128-be12-b612-37239c2d5237" type="standard" schema-version="v1.5.6" anchor="iso-19115-3">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1340,8 +1340,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_80ea8108-c65c-ddb6-e8aa-c665a0045747" type="standard" schema-version="v1.5.6" anchor="iso-19123">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_aabe242c-827d-aded-b241-3be464d2f755" type="standard" schema-version="v1.5.6" anchor="iso-19123">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1438,8 +1438,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_9ebc6cee-c1ff-d8c6-6a11-8b4b4afbb98f" type="standard" schema-version="v1.5.6" anchor="iso-19129">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_42865f1f-c964-6277-089f-451bd6a8d012" type="standard" schema-version="v1.5.6" anchor="iso-19129">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1520,8 +1520,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_af14841b-cb73-e962-2fef-b13373748c6f" type="standard" schema-version="v1.5.6" anchor="iso-19131">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_072ae6ea-c32a-ee75-4ada-18a46c3bf283" type="standard" schema-version="v1.5.6" anchor="iso-19131">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1633,8 +1633,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_ec9793d4-7b87-69e2-7829-bfe0eabb09e4" type="standard" schema-version="v1.5.6" anchor="iso-iec-19501">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_fb6dfb2c-52b4-b946-2d54-3423be55a90c" type="standard" schema-version="v1.5.6" anchor="iso-iec-19501">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Information technology</title>
 
@@ -1729,8 +1729,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_cf323763-f6bd-5086-96a2-bc5d463d95eb" type="standard" schema-version="v1.5.6" anchor="iso3166">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_f0138469-f223-57d9-3f72-c5380aa5a6d3" type="standard" schema-version="v1.5.6" anchor="iso3166">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-main">Codes for the representation of names of countries and their subdivisions</title>
 
@@ -1830,8 +1830,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_12203e44-52f8-22df-129f-b9148513fdd0" type="standard" schema-version="v1.5.6" anchor="iso-ts-19130">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_8ef4b956-75e3-1342-7c40-f97b42479ec4" type="standard" schema-version="v1.5.6" anchor="iso-ts-19130">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1920,8 +1920,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_c91db923-644d-11cb-608b-86cc66c7b8ef" type="standard" schema-version="v1.5.6" anchor="iso-ts-19130-2">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_a861a13f-ad85-ef54-117a-3cd1d1125bef" type="standard" schema-version="v1.5.6" anchor="iso-ts-19130-2">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -2014,8 +2014,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_e28c4da9-11f8-f1c8-5b89-9f5af68d1789" type="standard" schema-version="v1.5.6" anchor="iso-19139-1">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_1e480f9d-5af5-8714-7749-84a2be86fb1e" type="standard" schema-version="v1.5.6" anchor="iso-19139-1">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -2110,8 +2110,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_00a0d697-55ce-661b-0c31-63bff112e5ee" type="standard" schema-version="v1.5.6" anchor="iso-10646-1">
-  <fetched>2026-11-25</fetched>
+<bibitem id="_255389b4-d1aa-4dee-4e8e-1acce13b6695" type="standard" schema-version="v1.5.6" anchor="iso-10646-1">
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Information technology</title>
 
@@ -5980,17 +5980,19 @@ International Hydrographic Review.
 </clause>
 
 
-</sections><annex id="_0b2e22ab-f7c4-5927-15d2-ec22bfbfa2fb" anchor="annex-data-classification-and-encoding-guide" obligation="normative">
+</sections><annex id="_d23bfca6-ffd1-7466-d49b-1ad1e5090261" anchor="annex-data-classification-and-encoding-guide" obligation="normative">
 <title id="_a4953499-d206-796a-a9f4-610abb842968">Data Classification and Encoding Guide</title>
-<clause id="_d4b9bf47-1b58-f1ae-2f02-8b08f47bb95e" obligation="normative">
+<p id="_ad356a9f-85e3-61d5-0688-cc86cf73299c">This annex renders the data classification and encoding guide directly from the S-100 Feature Catalogue instance document (<tt>FC/102_3_0_0_FC.XML</tt>) against the published S-100 Feature Catalogue schema (<tt>FC/schema/S100FC.xsd</tt>). The catalogue file is the source of record; the guidance content the catalogue does not carry (primitive, constraint, unit, resolution, remarks) is maintained inline below.</p>
+
+<clause id="_fcd81fba-51ff-ba75-4e79-9ebf3f586f63" obligation="normative">
 <title id="_55d3c9ea-cc83-8503-95f0-a828e6f4dd9d">Features</title>
-<clause id="_2cdc73ca-9f45-adae-e01d-7cea7d1c12d1" obligation="normative">
+<clause id="_c9c31d55-172f-545f-6bfe-5c7792f93a1c" obligation="normative">
 <title id="_26e12aa4-5606-bb23-b656-d85142f9152f">BathymetryCoverage</title>
-<table id="_556f5fc0-0bd2-8669-6874-037d1b7aa3ce">
+<table id="_cfad9f5b-11cc-808f-a94e-1e3e2feb770d">
 <name id="_ea1c2ac8-414c-aef4-95f1-e3418ef0aef5">BathymetryCoverage feature parameters</name>
 <tbody><tr id="_2c1be1ce-9257-1b2e-1896-471ab0bbd000"><td id="_7f7043a1-c548-6584-45e1-e4e277a1fd6c" colspan="4" valign="top" align="left"><p id="_5f2a8087-ad3b-061c-7757-c5c5273b854a"><strong>Term</strong>: Bathymetry Coverage</p>
 </td>
-</tr><tr id="_96aae102-a6df-d64b-9647-2018542c0b7c"><td id="_c3bce019-3c72-1b4b-786b-294f85f16abd" colspan="4" valign="top" align="left"><p id="_a15bff2d-c977-716c-449c-7ae514904178"><strong>IHO Definition</strong>: A set of value items required to define a dataset representing a depth calculation and its associated uncertainty.</p>
+</tr><tr id="_410bc4b2-25b8-7e0c-2479-f400db7d6643"><td id="_9c5002f6-ace8-0d84-39a4-47ae2de42f33" colspan="4" valign="top" align="left"><p id="_db79fc5b-1727-1d8f-d283-bd1018190ff1"><strong>IHO Definition</strong>: A set of value items required to define a dataset representing an depth calculation and its associated uncertainty.</p>
 </td>
 </tr><tr id="_62a9a1b2-0c19-d992-5ca9-ffc89fc5d408"><td id="_65c61ecd-fc4f-36ab-7a0d-7a896cf234f5" colspan="4" valign="top" align="left"><p id="_5ade3ecc-65ad-cf41-8406-595a9ef5295f"><strong>Primitive</strong>: S100_IF_GridCoverage</p>
 </td>
@@ -5998,19 +6000,19 @@ International Hydrographic Review.
 <th id="_822f48b8-b859-133a-93ed-916b324d5c2a" valign="top" align="left">Allowable Encoding Value</th>
 <th id="_06fedae9-1c99-78af-7a6b-1d6d8297795f" valign="top" align="left">Type</th>
 <th id="_67ed5a7f-191e-60c0-2381-b0d6e9bc5d16" valign="top" align="left">Multiplicity</th>
-</tr><tr id="_22c2df9d-b26f-55f5-eee1-a4b83b156595"><td id="_93daafdf-6990-d224-69c9-a29104cee710" valign="top" align="left"><p id="_ebf14ddd-6e08-1c20-f0bb-dd9101bb4d5a">depth</p>
+</tr><tr id="_867f4a33-81ef-55a0-5815-bb23cb88f277"><td id="_93daafdf-6990-d224-69c9-a29104cee710" valign="top" align="left"><p id="_ebf14ddd-6e08-1c20-f0bb-dd9101bb4d5a">depth</p>
 </td>
 <td id="_941d1afb-e268-dbcc-cd6c-d70f754975d2" valign="top" align="left"><p id="_1773efa3-0b69-1fbd-ab0b-4ed1fbcb9a9f">Must be in decimal metres with resolution not to exceed 0.01 metres</p>
 </td>
-<td id="_50b72168-28f0-addc-8b28-c5dc10f1e815" valign="top" align="left"><p id="_5327c842-713f-9c03-865d-9768e1bc1157">real (32-bit Float)</p>
+<td id="_10bfdd12-e9aa-5238-0ed2-1131d381f422" valign="top" align="left"><p id="_4c1e8c07-6d3a-0158-1331-c19ec5cc55ec">real</p>
 </td>
 <td id="_7ee8764e-1a3b-43c2-6b2c-7a13a734e75f" valign="top" align="left"><p id="_67e1a445-9a6b-edbc-e1ea-8bdcf843c2d6">1</p>
 </td>
-</tr><tr id="_da9ab4ef-1029-b2e0-b306-2912332459da"><td id="_1288ddef-0bd2-fe02-0e78-8df26c930557" valign="top" align="left"><p id="_57bbcde4-7b24-1fd4-1124-65db8abf9b56">uncertainty</p>
+</tr><tr id="_6348d6da-0303-15db-522b-53579f61907d"><td id="_1288ddef-0bd2-fe02-0e78-8df26c930557" valign="top" align="left"><p id="_57bbcde4-7b24-1fd4-1124-65db8abf9b56">uncertainty</p>
 </td>
 <td id="_f13fe8fe-3277-9414-94bc-a902f25a904f" valign="top" align="left"><p id="_0b61c33e-295c-2821-683d-0ebe9eec541f">Must be in decimal metres with resolution not to exceed 0.01 metres</p>
 </td>
-<td id="_77010071-1391-a7ea-f839-3eeb7624b933" valign="top" align="left"><p id="_fc2cf05c-0ddc-4001-3d2f-0ceb881ac657">real (32-bit Float)</p>
+<td id="_338a3bfb-691f-0cc7-d7ce-ce5d4a7cbb0c" valign="top" align="left"><p id="_519e2a55-6dc6-cdf6-90b0-fe02068cafd4">real</p>
 </td>
 <td id="_b4bf38d9-29f8-fb52-14cd-f2ede01146ed" valign="top" align="left"><p id="_288d4c05-d3c9-4cc3-9e23-85d6f2fb6d6f">0..1</p>
 </td>
@@ -6018,9 +6020,9 @@ International Hydrographic Review.
 </table>
 </clause>
 
-<clause id="_f0bfa586-619b-88f4-f463-8c502fc4249b" obligation="normative">
+<clause id="_5f1475a8-b59b-b0f1-1bed-e4859858279b" obligation="normative">
 <title id="_c70fdca5-5ec9-dbec-f86f-54c58e645d51">QualityOfBathymetryCoverage</title>
-<table id="_addf5190-d0ac-8e72-3731-5a7af318a5a4">
+<table id="_927b419e-9389-9687-0539-2480c54cbe51">
 <name id="_a038f5a8-f9de-f36f-2fc2-ec9186fa249a">QualityOfBathymetryCoverage feature parameters</name>
 <tbody><tr id="_3cef9e50-6536-dbd1-7db1-38dcb0dd9a34"><td id="_8a1f0936-49c0-9ea0-9fd8-943fa21c81aa" colspan="4" valign="top" align="left"><p id="_5c6731ed-5fdf-2d8f-81ac-8de1791e5780"><strong>Term</strong>: Quality Of Bathymetry Coverage.</p>
 </td>
@@ -6032,11 +6034,11 @@ International Hydrographic Review.
 <th id="_5ac6e13a-cdf3-0ad6-d9a6-cc548313522d" valign="top" align="left">Constraint</th>
 <th id="_2691db12-36b3-e033-4865-f2ba25d8cec1" valign="top" align="left">Type</th>
 <th id="_61d0c820-ee90-99ed-8512-b67baa15e705" valign="top" align="left">Multiplicity</th>
-</tr><tr id="_218289cc-e453-0eae-bbbf-5976a56c99ea"><td id="_5b473672-ce8a-86b5-8e29-8125cf2b03de" valign="top" align="left"><p id="_80cf4f89-24c0-1503-1072-868ceae914bb">iD</p>
+</tr><tr id="_6ad1c4d2-8288-a805-ce45-9955e8b8a511"><td id="_5b473672-ce8a-86b5-8e29-8125cf2b03de" valign="top" align="left"><p id="_80cf4f89-24c0-1503-1072-868ceae914bb">iD</p>
 </td>
 <td id="_51e2d39b-0088-ff2f-671d-a0abaecaf204" valign="top" align="left"><p id="_b0e4bcde-2752-34e8-93b4-31e714a8db7d">Each record must have a unique identifier.</p>
 </td>
-<td id="_260a9145-4b23-5767-f9ae-8541c7b8792e" valign="top" align="left"><p id="_de6b3e3c-83a1-432a-ac76-bb875270f3ca">unsigned 32-bit Integer</p>
+<td id="_8a9b5c97-1cd5-4726-d8f6-38794a4023e0" valign="top" align="left"><p id="_acdd5e84-f7ca-db7f-4560-bc442b3784f4">integer</p>
 </td>
 <td id="_71f48edd-5b60-37a3-3680-7f7fe6ed29e6" valign="top" align="left"><p id="_f6684359-3125-9341-0539-77cbc385e683">1</p>
 </td>
@@ -6045,13 +6047,13 @@ International Hydrographic Review.
 </clause>
 </clause>
 
-<clause id="_5f347f5f-b216-2a42-eb4b-060e8bb1e343" obligation="normative">
+<clause id="_21f0c0a4-21ff-7f81-7b36-c40199509e47" obligation="normative">
 <title id="_c39b538a-2849-bc26-cbae-21379be3faf4">Feature Attributes</title>
-<clause id="_470d62cd-fd6b-9886-7052-36131587c773" obligation="normative">
+<clause id="_6ad580fa-6a24-489a-1cd7-06492b1c1a29" obligation="normative">
 <title id="_299a0191-b182-e0e2-946c-060a0167119d">BathymetryCoverage</title>
-<table id="_e5cd042b-99e9-ef66-1718-254298332940">
+<table id="_a7f2cd52-934f-eea3-e7eb-b58a825ffd84">
 <name id="_05b2997e-886d-45f6-09eb-dcea3ec5120f">BathymetryCoverage feature attribute parameters</name>
-<tbody><tr id="_d3b103e8-322f-5c9e-9d8f-2c884c906864"><td id="_b48e0a33-4bd3-0fe5-d685-5ccb79ab44dd" valign="top" align="left"><p id="_83d05969-5c84-2d9d-b21e-d57ccb11d4f1">IHO Definition: <strong>depth</strong>. The vertical distance from a given water level to the bottom [<eref type="inline" bibitemid="iho-s32" citeas="S-32"/>].</p>
+<tbody><tr id="_265556b1-e75c-3839-f7c2-967de6c39b57"><td id="_6cf6f559-c481-882f-0687-5c57ddb015df" valign="top" align="left"><p id="_32ae8769-b89b-fbd0-eefb-9d044a72256e">IHO Definition: <strong>depth</strong>. The vertical distance from a given water level to the bottom.</p>
 </td>
 </tr><tr id="_82881fd0-96c3-3a88-a957-282dba91411c"><td id="_231936b5-193c-9d79-56a0-a92f0ab0f3e4" valign="top" align="left"><p id="_5aa9ba47-1f9f-90ff-abaa-b6e60a688fbf">Unit: metres</p>
 </td>
@@ -6063,7 +6065,7 @@ International Hydrographic Review.
 </li>
 </ul>
 </td>
-</tr><tr id="_0714bfe2-8ed7-12ab-c8f5-5e6f3f365939"><td id="_5106c07f-ce97-a7cf-2376-2a6e875ffd03" valign="top" align="left"><p id="_ca25cb7a-7303-586e-d824-beeb1e5cce40">IHO Definition: <strong>uncertainty</strong>. Estimate characterising the range of values within which the true value of a measurement is expected to lie as defined within a particular confidence level. It is expressed as a positive value.</p>
+</tr><tr id="_02b7a33f-f7d7-9b56-1d71-5ed6a2539088"><td id="_c771357c-a29a-5589-f933-e66cb557e89b" valign="top" align="left"><p id="_c516a85b-833b-d8cc-8b18-703f2eb0dc1b">IHO Definition: <strong>uncertainty</strong>. The interval (about a given value) that will contain the true value of the measurement at a specific confidence level.</p>
 </td>
 </tr><tr id="_7583b6af-1ebe-aead-1daa-c384c29c2c70"><td id="_76aedb84-3e52-0dfe-e101-e917e2b5fca7" valign="top" align="left"><p id="_71b151de-7525-a91c-20a4-2e44d0e46531">Unit: metres</p>
 </td>
@@ -6081,11 +6083,11 @@ International Hydrographic Review.
 </table>
 </clause>
 
-<clause id="_3201775f-f93f-4304-606b-4520caa8519a" obligation="normative">
+<clause id="_d2624a22-0821-a94b-9e7d-4d5e2396d63b" obligation="normative">
 <title id="_94ca8e26-96d2-d84b-8fb9-b4c5943237d1">QualityOfBathymetryCoverage</title>
-<table id="_6a73cdb2-cdd8-23c4-61e7-15cedf60ae88">
+<table id="_d7c95923-9ab6-4dfa-612d-414f87c755af">
 <name id="_97ec2bc6-d338-ad4b-e59a-c5bb22781861">QualityOfBathymetryCoverage feature attribute parameters</name>
-<tbody><tr id="_e72eada6-d7f6-af1f-fedc-512817dcabdf"><td id="_e2609989-b051-2325-b1aa-21f55074f41d" valign="top" align="left"><p id="_3d5d1704-04de-b64d-56ab-174d93e06500">IHO Definition: <strong>iD</strong>. Meta data record identifier for QualityOfBathymetryCoverage</p>
+<tbody><tr id="_5461b3a1-ac02-f23d-bdc4-60a575242f19"><td id="_c098d1cb-caab-7e1f-7fc5-7846cd244ecc" valign="top" align="left"><p id="_c806c579-8da2-7767-cd42-2d29b4693f72">IHO Definition: <strong>iD</strong>. Meta data record identifier for QualityOfBathymetric Coverage</p>
 </td>
 </tr><tr id="_3efc3ac8-d31a-a13c-9c70-ea9666291b8a"><td id="_f6a9300a-1bc1-9ee3-08bd-63de207c4ae4" valign="top" align="left"><p id="_acb40cbb-7c70-cbcd-9588-054728ea3d2d">Unit:</p>
 </td>

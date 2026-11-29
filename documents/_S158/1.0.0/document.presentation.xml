@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<metanorma xmlns="https://www.metanorma.org/ns/standoc" type="presentation" version="1.4.8" schema-version="v2.3.0" flavor="iho">
+<metanorma xmlns="https://www.metanorma.org/ns/standoc" type="presentation" version="1.4.11" schema-version="v2.3.0" flavor="iho">
 <bibdata type="standard">
 <title language="en" type="main">Bathymetric Surface Validation Checks</title>
-<docidentifier primary="true" type="IHO">S-158</docidentifier><docnumber>158</docnumber><date type="published"><on>2025-12-31</on></date><contributor><role type="author"/><organization>
+<docidentifier primary="true" type="IHO">S-158:102</docidentifier><docidentifier type="URN">urn:mrn:iho:pub:spec:s158-102</docidentifier><docnumber>158</docnumber><date type="published"><on>2025-12-31</on></date><contributor><role type="author"/><organization>
 <name>International Hydrographic Organization</name>
 <abbreviation>IHO</abbreviation></organization></contributor><contributor><role type="author"><description>committee</description></role><organization>
 <name>International Hydrographic Organization</name>
@@ -2203,9 +2203,9 @@ As amended by Amendment 1, 2018.</formattedref><docidentifier type="metanorma-or
 </clause>
 
 
-</sections><bibliography><references id="_e28b5acd-452b-1b6c-bf8c-c242a10ca297" normative="false" obligation="informative" semx-id="_e28b5acd-452b-1b6c-bf8c-c242a10ca297" hidden="true" displayorder="14">
-<title id="_79a2af9e-6853-19a3-fcb8-27eb8dad0c44" semx-id="_2b4ed339-a7ed-1bbb-9576-55fcbc1ace3a">Bibliography</title><fmt-title depth="1" id="_2da55403-b11b-078e-f7e8-f49a7def2e71"><semx element="title" source="_79a2af9e-6853-19a3-fcb8-27eb8dad0c44">Bibliography</semx></fmt-title><bibitem id="ISO_19101" type="standard" schema-version="v1.5.6" anchor="ISO_19101" hidden="true" semx-id="_2d854cc3-d6cf-130d-e3f6-d3dc9b7c3c6d"><formattedref>ISO 19101: Geographic information — Reference model, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/26002.html">https://www.iso.org/standard/26002.html</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+</sections><bibliography><references id="_081855b9-d410-a889-98d9-0be7d1876e06" normative="false" obligation="informative" semx-id="_081855b9-d410-a889-98d9-0be7d1876e06" hidden="true" displayorder="14">
+<title id="_79a2af9e-6853-19a3-fcb8-27eb8dad0c44" semx-id="_2b4ed339-a7ed-1bbb-9576-55fcbc1ace3a">Bibliography</title><fmt-title depth="1" id="_2da55403-b11b-078e-f7e8-f49a7def2e71"><semx element="title" source="_79a2af9e-6853-19a3-fcb8-27eb8dad0c44">Bibliography</semx></fmt-title><bibitem id="ISO_19101" type="standard" schema-version="v1.5.6" anchor="ISO_19101" hidden="true" semx-id="_58fa6857-3670-08df-1dab-9bf50c00733e"><formattedref>ISO 19101: Geographic information — Reference model, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/26002.html">https://www.iso.org/standard/26002.html</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -2380,8 +2380,8 @@ As amended by Amendment 1, 2018.</formattedref><docidentifier type="metanorma-or
   <place>
     <city>Geneva</city>
   </place>
-</bibitem><bibitem id="ISO_19107" type="standard" schema-version="v1.5.6" anchor="ISO_19107" hidden="true" semx-id="_b5cd2be9-9614-c191-862c-7a6fc07c4958"><formattedref>ISO 19107: Geographic information — Spatial schema, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/66175.html">https://www.iso.org/standard/66175.html</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+</bibitem><bibitem id="ISO_19107" type="standard" schema-version="v1.5.6" anchor="ISO_19107" hidden="true" semx-id="_e42e3175-10a7-d1c9-e61a-7435cd9ae0d3"><formattedref>ISO 19107: Geographic information — Spatial schema, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/66175.html">https://www.iso.org/standard/66175.html</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -2558,8 +2558,8 @@ As amended by Amendment 1, 2018.</formattedref><docidentifier type="metanorma-or
   <place>
     <city>Geneva</city>
   </place>
-</bibitem><bibitem id="ISO_19103" type="standard" schema-version="v1.5.6" anchor="ISO_19103" hidden="true" semx-id="_dba0bb52-6b88-9e03-3f80-0f336df43eee"><formattedref>ISO 19103: Geographic information — Conceptual schema language, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/83454.html">https://www.iso.org/standard/83454.html</fmt-link>).</formattedref>
-  <fetched>2026-11-25</fetched>
+</bibitem><bibitem id="ISO_19103" type="standard" schema-version="v1.5.6" anchor="ISO_19103" hidden="true" semx-id="_9e14cd6b-a8c3-d935-ebd3-2220dcc174a4"><formattedref>ISO 19103: Geographic information — Conceptual schema language, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/83454.html">https://www.iso.org/standard/83454.html</fmt-link>).</formattedref>
+  <fetched>2026-11-29</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
