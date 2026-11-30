@@ -37,7 +37,6 @@ jobs:
           test "$n" -eq 0
           ls -la public
 
-      - if: always()
       - uses: actions/upload-artifact@v4
         if: always()
         with:
