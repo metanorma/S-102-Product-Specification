@@ -25,7 +25,7 @@ jobs:
         run: ./metanorma-linux-x86_64 --version
 
       - name: site generate (the full repository, default metanorma.yml)
-        run: ./metanorma-linux-x86_64 site generate 2>&1 | tee sitegen.log
+        run: ./metanorma-linux-x86_64 site generate --agree-to-terms 2>&1 | tee sitegen.log
         env:
           GITHUB_TOKEN: ${{ github.token }}
 
