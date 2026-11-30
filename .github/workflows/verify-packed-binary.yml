@@ -1,0 +1,47 @@
+name: verify-packed-binary
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  sitegen:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Fetch the packed metanorma 1.18.9 Linux binary
+        run: |
+          gh release download v1.18.9 -R metanorma/packed-metanorma \
+            -p "metanorma-linux-x86_64.tgz"
+          tar -xzf metanorma-linux-x86_64.tgz
+          chmod +x metanorma-linux-x86_64
+        env:
+          GH_TOKEN: ${{ github.token }}
+
+      - name: metanorma version
+        run: ./metanorma-linux-x86_64 --version
+
+      - name: site generate (the full repository, default metanorma.yml)
+        run: ./metanorma-linux-x86_64 site generate 2>&1 | tee sitegen.log
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
+      - name: Assert the outputs exist and carry no font warnings
+        run: |
+          test -d public
+          n=$(grep -RciE "not found.*Substituting" public/*/*.err 2>/dev/null | awk -F: '{s+=$2} END {print s+0}')
+          echo "font-substitution warnings: $n"
+          test "$n" -eq 0
+          ls -la public
+
+      - if: always()
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: sitegen-output
+          path: |
+            sitegen.log
+            public/
