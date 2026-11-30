@@ -38,7 +38,8 @@ jobs:
       - name: Install the site-template font (Fira Code)
         run: |
           printf '= f\n:mn-document-class: iso\n:monospacefont: Fira Code\n\nT.\n' > /tmp/fira-probe.adoc
-          ./metanorma-linux-x86_64 compile --agree-to-terms /tmp/fira-probe.adoc 2>&1 | tail -2
+          ./metanorma-linux-x86_64 compile --agree-to-terms /tmp/fira-probe.adoc 2>&1 | tee fira-probe.log | tail -6 || true
+          grep -iE "error|missing|fontist" fira-probe.log | head -5 || true
 
       - name: site generate (the full repository, default metanorma.yml)
         run: ./metanorma-linux-x86_64 site generate --agree-to-terms 2>&1 | tee sitegen.log
