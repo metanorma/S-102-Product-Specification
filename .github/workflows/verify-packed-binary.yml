@@ -24,6 +24,17 @@ jobs:
       - name: metanorma version
         run: ./metanorma-linux-x86_64 --version
 
+      - name: Warm the fontist cache (compile each document once)
+        run: |
+          set +e
+          grep -E '^\s*- ' metanorma.yml | sed 's/^\s*- //' | while read -r f; do
+            echo "=== warming $f"
+            ./metanorma-linux-x86_64 compile --agree-to-terms "$f" 2>&1 | tail -3
+          done
+          set -e
+        env:
+          GITHUB_TOKEN: ${{ github.token }}
+
       - name: site generate (the full repository, default metanorma.yml)
         run: ./metanorma-linux-x86_64 site generate --agree-to-terms 2>&1 | tee sitegen.log
         env:
