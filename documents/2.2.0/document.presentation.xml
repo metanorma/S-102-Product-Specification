@@ -273,7 +273,7 @@ sourcecode .nt {
 
 </clause></preface><sections>
 
-<clause id="sec-overview" anchor="sec-overview" obligation="normative" semx-id="_1abadbac-2185-b28e-e52a-8bc0739cdafb" displayorder="3">
+<clause id="sec-overview" anchor="sec-overview" obligation="normative" semx-id="_54819418-b8c4-3c8d-1e0a-bb817535376d" displayorder="3">
 <title id="_c6adaea6-a036-2e0d-8793-b30900cc2285" semx-id="_6a13218d-655a-ce5a-a75b-2a8f4a2affc3">Overview</title><fmt-title depth="1" id="_ae9412d6-10af-04cc-f253-5617e451e298"><span class="fmt-caption-label"><semx element="autonum" source="sec-overview">1</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_c6adaea6-a036-2e0d-8793-b30900cc2285">Overview</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Section</span> <semx element="autonum" source="sec-overview">1</semx></fmt-xref-label>
 <p id="_63d21965-446c-02b9-fecb-699d6e8faa7a" semx-id="_63d21965-446c-02b9-fecb-699d6e8faa7a">With the advent of electronic navigation and the technological progress of surveying systems and production capabilities, the ability to enhance maritime navigation with the portrayal of high-resolution bathymetry has become a requirement. The provision and utilization of such data in a standardized format is essential to support the safe and precise navigation of marine vessels, and furthermore an important basis for many other maritime applications.</p>
 
@@ -282,10 +282,10 @@ sourcecode .nt {
 <p id="_b83bc247-8615-c795-0bf2-b55449a37e69" semx-id="_b83bc247-8615-c795-0bf2-b55449a37e69">This document describes an S-100 compliant product specification for a bathymetric surface product. Incorporating aspects of the navigation surface concept <eref type="inline" bibitemid="NavigationSurface" citeas="The Navigation Surface" id="_2e92ecb1-f514-e637-64e4-277bc8b3c83a">[Smith et al, 2002]</eref><semx element="eref" source="_2e92ecb1-f514-e637-64e4-277bc8b3c83a"><fmt-xref type="inline" target="NavigationSurface">[Smith et al, 2002]</fmt-xref></semx>, an S-102 bathymetric surface product is a digital elevation model which represents the seafloor in a regular grid structure. It can be used alone or as an important element/source for future S-100 conformant ECDIS navigation. The product specification is based on the IHO S-100 framework specification and the ISO 19100 series of standards. It comprises the content model (spatial structure and metadata), encoding structure, portrayal and exchange file format for a bathymetric surface product.</p>
 </clause>
 
-<references id="_595b6b67-6738-8dfd-26f5-08b3b16ed366" normative="true" obligation="informative" semx-id="_595b6b67-6738-8dfd-26f5-08b3b16ed366">
-<title id="_95eda529-3fe2-e4d7-ac63-b961772d8d11" semx-id="_72654c3d-2b1e-ad22-df33-e3b55e043dfd">References</title><fmt-title depth="2" id="_230bbeee-93da-2bf8-ce3a-28f8034f3da0"><span class="fmt-caption-label"><semx element="autonum" source="sec-overview">1</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_595b6b67-6738-8dfd-26f5-08b3b16ed366">2</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_95eda529-3fe2-e4d7-ac63-b961772d8d11">References</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Clause</span> <semx element="autonum" source="sec-overview">1</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_595b6b67-6738-8dfd-26f5-08b3b16ed366">2</semx></fmt-xref-label>
-<bibitem id="iho-s100" type="standard" schema-version="v1.5.6" anchor="iho-s100" semx-id="_cb39a9f4-0cc0-dd02-a33c-e5ce3eeb0268"><biblio-tag>[1]<tab/></biblio-tag><formattedref>S-100 edition 5.0.0: IHO Universal Hydrographic Data Model, International Hydrographic Organization (IHO) (<fmt-link target="https://iho.int/uploads/user/pubs/standards/s-100/S-100_5.0.0_Final_Clean_Web.pdf">https://iho.int/uploads/user/pubs/standards/s-100/S-100_5.0.0_Final_Clean_Web.pdf</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<references id="_65c30253-f2c7-c0b4-6d3f-b374c70ea9de" normative="true" obligation="informative" semx-id="_65c30253-f2c7-c0b4-6d3f-b374c70ea9de">
+<title id="_95eda529-3fe2-e4d7-ac63-b961772d8d11" semx-id="_72654c3d-2b1e-ad22-df33-e3b55e043dfd">References</title><fmt-title depth="2" id="_230bbeee-93da-2bf8-ce3a-28f8034f3da0"><span class="fmt-caption-label"><semx element="autonum" source="sec-overview">1</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_65c30253-f2c7-c0b4-6d3f-b374c70ea9de">2</semx></span><span class="fmt-caption-delim"><tab/></span><semx element="title" source="_95eda529-3fe2-e4d7-ac63-b961772d8d11">References</semx></fmt-title><fmt-xref-label><span class="fmt-element-name">Clause</span> <semx element="autonum" source="sec-overview">1</semx><span class="fmt-autonum-delim">.</span><semx element="autonum" source="_65c30253-f2c7-c0b4-6d3f-b374c70ea9de">2</semx></fmt-xref-label>
+<bibitem id="iho-s100" type="standard" schema-version="v1.5.6" anchor="iho-s100" semx-id="_09f923f3-f781-e964-ed3f-6b34aeaccf13"><biblio-tag>[1]<tab/></biblio-tag><formattedref>S-100 edition 5.0.0: IHO Universal Hydrographic Data Model, International Hydrographic Organization (IHO) (<fmt-link target="https://iho.int/uploads/user/pubs/standards/s-100/S-100_5.0.0_Final_Clean_Web.pdf">https://iho.int/uploads/user/pubs/standards/s-100/S-100_5.0.0_Final_Clean_Web.pdf</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" type="main">IHO Universal Hydrographic Data Model</title>
 
@@ -365,8 +365,8 @@ sourcecode .nt {
     <validityBegins>2022-12-01</validityBegins>
   </validity>
 </bibitem>
-<bibitem id="iho-s44" type="standard" schema-version="v1.5.6" anchor="iho-s44" semx-id="_9a1bc966-e3fc-97df-ec00-952c79f7eae1"><biblio-tag>[2]<tab/></biblio-tag><formattedref>S-44 edition 6.2.0: IHO Standards for Hydrographic Surveys, International Hydrographic Organization (IHO) (<fmt-link target="https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf">https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<bibitem id="iho-s44" type="standard" schema-version="v1.5.6" anchor="iho-s44" semx-id="_127d3be6-3724-d285-583f-a48cf066a272"><biblio-tag>[2]<tab/></biblio-tag><formattedref>S-44 edition 6.2.0: IHO Standards for Hydrographic Surveys, International Hydrographic Organization (IHO) (<fmt-link target="https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf">https://iho.int/uploads/user/pubs/standards/s-44/S-44_Edition_6.2.0_adopted.pdf</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" type="main">IHO Standards for Hydrographic Surveys</title>
 
@@ -457,8 +457,8 @@ sourcecode .nt {
     <validityBegins>2024-10-01</validityBegins>
   </validity>
 </bibitem>
-<bibitem id="iho-s4" type="standard" schema-version="v1.5.6" anchor="iho-s4" semx-id="_50fac3a3-edd6-23a2-4d10-c7da9e6cec6a"><biblio-tag>[3]<tab/></biblio-tag><formattedref>S-4 edition 4.10.0: Regulations for International (INT) Charts and Chart Specifications of the IHO, International Hydrographic Organization (IHO) (<fmt-link target="https://iho.int/uploads/user/pubs/standards/s-4/S-4%20Ed%204.10.0_FINAL.pdf">https://iho.int/uploads/user/pubs/standards/s-4/S-4%20Ed%204.10.0_FINAL.pdf</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<bibitem id="iho-s4" type="standard" schema-version="v1.5.6" anchor="iho-s4" semx-id="_b86b2cad-bec2-cb0d-c875-49b677c3e48d"><biblio-tag>[3]<tab/></biblio-tag><formattedref>S-4 edition 4.10.0: Regulations for International (INT) Charts and Chart Specifications of the IHO, International Hydrographic Organization (IHO) (<fmt-link target="https://iho.int/uploads/user/pubs/standards/s-4/S-4%20Ed%204.10.0_FINAL.pdf">https://iho.int/uploads/user/pubs/standards/s-4/S-4%20Ed%204.10.0_FINAL.pdf</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" type="main">Regulations for International (INT) Charts and Chart Specifications of the IHO</title>
 
@@ -616,8 +616,8 @@ sourcecode .nt {
     <validityBegins>2026-03-01</validityBegins>
   </validity>
 </bibitem>
-<bibitem id="iho-s32" type="standard" schema-version="v1.5.6" anchor="iho-s32" semx-id="_77258af4-77fd-d858-e201-afc4215a398b"><biblio-tag>[4]<tab/></biblio-tag><formattedref>S-32 edition 1.0.0: Hydrographic Dictionary — Glossary of ECDIS Related Terms, International Hydrographic Organization (IHO) (<fmt-link target="https://portal.iho.int/iho-ohi/S32/">https://portal.iho.int/iho-ohi/S32/</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<bibitem id="iho-s32" type="standard" schema-version="v1.5.6" anchor="iho-s32" semx-id="_8a85dc10-ab88-4568-0b94-03bfcc55df93"><biblio-tag>[4]<tab/></biblio-tag><formattedref>S-32 edition 1.0.0: Hydrographic Dictionary — Glossary of ECDIS Related Terms, International Hydrographic Organization (IHO) (<fmt-link target="https://portal.iho.int/iho-ohi/S32/">https://portal.iho.int/iho-ohi/S32/</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" type="main">Hydrographic Dictionary — Glossary of ECDIS Related Terms</title>
 
@@ -707,8 +707,8 @@ sourcecode .nt {
     <validityBegins>1994-01-01</validityBegins>
   </validity>
 </bibitem>
-<bibitem id="iso-8601" type="standard" schema-version="v1.5.6" anchor="iso-8601" semx-id="_d53c96e6-39da-309d-e3ce-9dad5af03f21"><biblio-tag>[5]<tab/></biblio-tag><formattedref>ISO 8601:2004: Data elements and interchange formats — Information interchange — Representation of dates and times, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/40874.html">https://www.iso.org/standard/40874.html</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<bibitem id="iso-8601" type="standard" schema-version="v1.5.6" anchor="iso-8601" semx-id="_b1928b7a-411c-9990-4226-3438a02bebc0"><biblio-tag>[5]<tab/></biblio-tag><formattedref>ISO 8601:2004: Data elements and interchange formats — Information interchange — Representation of dates and times, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/40874.html">https://www.iso.org/standard/40874.html</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Data elements and interchange formats</title>
 
@@ -823,8 +823,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-639-2" type="standard" schema-version="v1.5.6" anchor="iso-639-2" semx-id="_29c693ae-cc27-2904-d494-f8352c32365c"><biblio-tag>[6]<tab/></biblio-tag><formattedref>ISO 639-2:1998: Codes for the representation of names of languages — Part 2: Alpha-3 code, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/4767.html">https://www.iso.org/standard/4767.html</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<bibitem id="iso-639-2" type="standard" schema-version="v1.5.6" anchor="iso-639-2" semx-id="_0b350f82-97c9-f73a-d167-cc4b7e69eeb4"><biblio-tag>[6]<tab/></biblio-tag><formattedref>ISO 639-2:1998: Codes for the representation of names of languages — Part 2: Alpha-3 code, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/4767.html">https://www.iso.org/standard/4767.html</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-main">Codes for the representation of names of languages</title>
 
@@ -913,8 +913,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-19103" type="standard" schema-version="v1.5.6" anchor="iso-19103" semx-id="_ddbd1a37-09c7-6449-912e-4ae903b7ce41"><biblio-tag>[7]<tab/></biblio-tag><formattedref>ISO 19103:2015: Geographic information — Conceptual schema language, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/56734.html">https://www.iso.org/standard/56734.html</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<bibitem id="iso-19103" type="standard" schema-version="v1.5.6" anchor="iso-19103" semx-id="_bd06f0ed-0167-cd0b-4179-c4bea75a89fb"><biblio-tag>[7]<tab/></biblio-tag><formattedref>ISO 19103:2015: Geographic information — Conceptual schema language, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/56734.html">https://www.iso.org/standard/56734.html</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1003,8 +1003,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-19111" type="standard" schema-version="v1.5.6" anchor="iso-19111" semx-id="_c12cbfe5-b03d-b29c-a948-de8a7f57532b"><biblio-tag>[8]<tab/></biblio-tag><formattedref>ISO 19111:2007: Geographic information — Spatial referencing by coordinates, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/41126.html">https://www.iso.org/standard/41126.html</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<bibitem id="iso-19111" type="standard" schema-version="v1.5.6" anchor="iso-19111" semx-id="_0f6cab74-7411-e26c-6153-d5da9211c0ac"><biblio-tag>[8]<tab/></biblio-tag><formattedref>ISO 19111:2007: Geographic information — Spatial referencing by coordinates, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/41126.html">https://www.iso.org/standard/41126.html</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1111,8 +1111,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-19115-1" type="standard" schema-version="v1.5.6" anchor="iso-19115-1" semx-id="_eeddddfe-b802-0243-6108-a25ec3ce02dd"><biblio-tag>[9]<tab/></biblio-tag><formattedref>ISO 19115-1:2014/Amd 1:2018: Geographic information — Metadata — Part 1: Fundamentals — Amendment 1, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/73118.html">https://www.iso.org/standard/73118.html</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<bibitem id="iso-19115-1" type="standard" schema-version="v1.5.6" anchor="iso-19115-1" semx-id="_2c07a5ac-a19c-aa9e-a8ff-170b0c2bf793"><biblio-tag>[9]<tab/></biblio-tag><formattedref>ISO 19115-1:2014/Amd 1:2018: Geographic information — Metadata — Part 1: Fundamentals — Amendment 1, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/73118.html">https://www.iso.org/standard/73118.html</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1214,8 +1214,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-19115-2" type="standard" schema-version="v1.5.6" anchor="iso-19115-2" semx-id="_f05b8dd0-40d0-03cd-e605-a337c6669be7"><biblio-tag>[10]<tab/></biblio-tag><formattedref>ISO 19115-2:2009: Geographic information — Metadata — Part 2: Extensions for imagery and gridded data, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/39229.html">https://www.iso.org/standard/39229.html</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<bibitem id="iso-19115-2" type="standard" schema-version="v1.5.6" anchor="iso-19115-2" semx-id="_0bc7b77b-a8c7-9d98-1d06-7c7211f72e53"><biblio-tag>[10]<tab/></biblio-tag><formattedref>ISO 19115-2:2009: Geographic information — Metadata — Part 2: Extensions for imagery and gridded data, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/39229.html">https://www.iso.org/standard/39229.html</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1311,8 +1311,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-19115-3" type="standard" schema-version="v1.5.6" anchor="iso-19115-3" semx-id="_9b453dcb-d128-be12-b612-37239c2d5237"><biblio-tag>[11]<tab/></biblio-tag><formattedref>ISO/TS 19115-3:2016: Geographic information —  Metadata — Part 3: XML schema implementation for fundamental concepts, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/32579.html">https://www.iso.org/standard/32579.html</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<bibitem id="iso-19115-3" type="standard" schema-version="v1.5.6" anchor="iso-19115-3" semx-id="_82aaf613-1d29-97f8-3aba-3d2c4d32c62c"><biblio-tag>[11]<tab/></biblio-tag><formattedref>ISO/TS 19115-3:2016: Geographic information —  Metadata — Part 3: XML schema implementation for fundamental concepts, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/32579.html">https://www.iso.org/standard/32579.html</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1407,8 +1407,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-19123" type="standard" schema-version="v1.5.6" anchor="iso-19123" semx-id="_aabe242c-827d-aded-b241-3be464d2f755"><biblio-tag>[12]<tab/></biblio-tag><formattedref>ISO 19123:2005: Geographic information — Schema for coverage geometry and functions, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/40121.html">https://www.iso.org/standard/40121.html</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<bibitem id="iso-19123" type="standard" schema-version="v1.5.6" anchor="iso-19123" semx-id="_981221bf-4e5c-b30f-9d31-86adb38fcc06"><biblio-tag>[12]<tab/></biblio-tag><formattedref>ISO 19123:2005: Geographic information — Schema for coverage geometry and functions, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/40121.html">https://www.iso.org/standard/40121.html</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1505,8 +1505,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-ts-19129" type="standard" schema-version="v1.5.6" anchor="iso-ts-19129" semx-id="_42865f1f-c964-6277-089f-451bd6a8d012"><biblio-tag>[13]<tab/></biblio-tag><formattedref>ISO/TS 19129:2009: Geographic information — Imagery, gridded and coverage data framework, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/43041.html">https://www.iso.org/standard/43041.html</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<bibitem id="iso-ts-19129" type="standard" schema-version="v1.5.6" anchor="iso-ts-19129" semx-id="_335d8aaf-9487-d8e0-d596-126f3008ec83"><biblio-tag>[13]<tab/></biblio-tag><formattedref>ISO/TS 19129:2009: Geographic information — Imagery, gridded and coverage data framework, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/43041.html">https://www.iso.org/standard/43041.html</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1587,8 +1587,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-19131" type="standard" schema-version="v1.5.6" anchor="iso-19131" semx-id="_072ae6ea-c32a-ee75-4ada-18a46c3bf283"><biblio-tag>[14]<tab/></biblio-tag><formattedref>ISO 19131:2007/Amd 1:2011: Geographic information — Data product specifications — Amendment 1: Requirements relating to the inclusion of an application schema and feature catalogue and the treatment of coverages in an application schema., International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/51790.html">https://www.iso.org/standard/51790.html</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<bibitem id="iso-19131" type="standard" schema-version="v1.5.6" anchor="iso-19131" semx-id="_702112b8-d152-43ac-c119-b30c60051b91"><biblio-tag>[14]<tab/></biblio-tag><formattedref>ISO 19131:2007/Amd 1:2011: Geographic information — Data product specifications — Amendment 1: Requirements relating to the inclusion of an application schema and feature catalogue and the treatment of coverages in an application schema., International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/51790.html">https://www.iso.org/standard/51790.html</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1700,8 +1700,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-iec-19501" type="standard" schema-version="v1.5.6" anchor="iso-iec-19501" semx-id="_fb6dfb2c-52b4-b946-2d54-3423be55a90c"><biblio-tag>[15]<tab/></biblio-tag><formattedref>ISO/IEC 19501:2005: Information technology — Open Distributed Processing — Unified Modeling Language (UML) Version 1.4.2, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/32620.html">https://www.iso.org/standard/32620.html</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<bibitem id="iso-iec-19501" type="standard" schema-version="v1.5.6" anchor="iso-iec-19501" semx-id="_c3d2e30f-3866-1060-a46e-5861e8b23953"><biblio-tag>[15]<tab/></biblio-tag><formattedref>ISO/IEC 19501:2005: Information technology — Open Distributed Processing — Unified Modeling Language (UML) Version 1.4.2, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/32620.html">https://www.iso.org/standard/32620.html</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Information technology</title>
 
@@ -1796,8 +1796,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso3166" type="standard" schema-version="v1.5.6" anchor="iso3166" semx-id="_f0138469-f223-57d9-3f72-c5380aa5a6d3"><biblio-tag>[16]<tab/></biblio-tag><formattedref>ISO 3166-2:2013: Codes for the representation of names of countries and their subdivisions — Part 2: Country subdivision code, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/63546.html">https://www.iso.org/standard/63546.html</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<bibitem id="iso3166" type="standard" schema-version="v1.5.6" anchor="iso3166" semx-id="_755c0df0-0055-5891-24bf-87741e7b4a1b"><biblio-tag>[16]<tab/></biblio-tag><formattedref>ISO 3166-2:2013: Codes for the representation of names of countries and their subdivisions — Part 2: Country subdivision code, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/63546.html">https://www.iso.org/standard/63546.html</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-main">Codes for the representation of names of countries and their subdivisions</title>
 
@@ -1897,8 +1897,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-ts-19130" type="standard" schema-version="v1.5.6" anchor="iso-ts-19130" semx-id="_8ef4b956-75e3-1342-7c40-f97b42479ec4"><biblio-tag>[17]<tab/></biblio-tag><formattedref>ISO/TS 19130:2010: Geographic information — Imagery sensor models for geopositioning, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/51789.html">https://www.iso.org/standard/51789.html</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<bibitem id="iso-ts-19130" type="standard" schema-version="v1.5.6" anchor="iso-ts-19130" semx-id="_684e75df-7315-39d1-cd88-a074cf01fc5f"><biblio-tag>[17]<tab/></biblio-tag><formattedref>ISO/TS 19130:2010: Geographic information — Imagery sensor models for geopositioning, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/51789.html">https://www.iso.org/standard/51789.html</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1987,8 +1987,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-ts-19130-2" type="standard" schema-version="v1.5.6" anchor="iso-ts-19130-2" semx-id="_a861a13f-ad85-ef54-117a-3cd1d1125bef"><biblio-tag>[18]<tab/></biblio-tag><formattedref>ISO/TS 19130-2:2014: Geographic information — Imagery sensor models for geopositioning — Part 2: SAR, InSAR, lidar and sonar, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/56113.html">https://www.iso.org/standard/56113.html</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<bibitem id="iso-ts-19130-2" type="standard" schema-version="v1.5.6" anchor="iso-ts-19130-2" semx-id="_4a7eaac9-2459-857c-6909-1c79311ff295"><biblio-tag>[18]<tab/></biblio-tag><formattedref>ISO/TS 19130-2:2014: Geographic information — Imagery sensor models for geopositioning — Part 2: SAR, InSAR, lidar and sonar, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/56113.html">https://www.iso.org/standard/56113.html</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -2081,8 +2081,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-19139-1" type="standard" schema-version="v1.5.6" anchor="iso-19139-1" semx-id="_1e480f9d-5af5-8714-7749-84a2be86fb1e"><biblio-tag>[19]<tab/></biblio-tag><formattedref>ISO/TS 19139-1:2019: Geographic information — XML schema implementation — Part 1: Encoding rules, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/67253.html">https://www.iso.org/standard/67253.html</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<bibitem id="iso-19139-1" type="standard" schema-version="v1.5.6" anchor="iso-19139-1" semx-id="_a846e991-6257-95ed-433e-817728fe1e7e"><biblio-tag>[19]<tab/></biblio-tag><formattedref>ISO/TS 19139-1:2019: Geographic information — XML schema implementation — Part 1: Encoding rules, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/67253.html">https://www.iso.org/standard/67253.html</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -2177,8 +2177,8 @@ sourcecode .nt {
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="iso-10646-1" type="standard" schema-version="v1.5.6" anchor="iso-10646-1" semx-id="_255389b4-d1aa-4dee-4e8e-1acce13b6695"><biblio-tag>[20]<tab/></biblio-tag><formattedref>ISO/IEC 10646-1:2000: Information technology — Universal Multiple-Octet Coded Character Set (UCS) — Part 1: Architecture and Basic Multilingual Plane, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/29819.html">https://www.iso.org/standard/29819.html</fmt-link>).</formattedref>
-  <fetched>2026-11-29</fetched>
+<bibitem id="iso-10646-1" type="standard" schema-version="v1.5.6" anchor="iso-10646-1" semx-id="_fc5a599b-f8d1-3843-d7b7-1777154ba02d"><biblio-tag>[20]<tab/></biblio-tag><formattedref>ISO/IEC 10646-1:2000: Information technology — Universal Multiple-Octet Coded Character Set (UCS) — Part 1: Architecture and Basic Multilingual Plane, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/29819.html">https://www.iso.org/standard/29819.html</fmt-link>).</formattedref>
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Information technology</title>
 
@@ -7444,7 +7444,7 @@ sourcecode .nt {
 </clause>
 </clause>
 </annex>
-<annotation-container><annotation id="_e1f82255-7de2-6f21-7861-3a37997b56fd" reviewer="Lawrence Haynes Haselmaier" from="lhh1-start1" to="lhh1-end1" type="review" date="2026-11-29T00:00:00Z" semx-id="_e1f82255-7de2-6f21-7861-3a37997b56fd"><p id="_83f606e5-26b8-e391-e390-5ab71dda1313" semx-id="_83f606e5-26b8-e391-e390-5ab71dda1313">From J. Le Deunf – It would be helpful to specify and/or indicate the amended §</p>
-</annotation><annotation id="_04187b1b-7bc7-e962-d414-d0c1fda83ff8" reviewer="Lawrence Haynes Haselmaier" from="itd" to="conlev" type="review" date="2026-11-29T00:00:00Z" semx-id="_04187b1b-7bc7-e962-d414-d0c1fda83ff8"><p id="_4ef9826f-2696-6d36-8ea5-d7dbfe03e75b" semx-id="_4ef9826f-2696-6d36-8ea5-d7dbfe03e75b">After Andy/Anthony/Lawrence meeting: UKHO — added this in as discussed. Looking in S-44 section 2.7 as a guide to how confidence level and SD interact it is more complicated when we get to the horizontal uncertainty as technically this is a 2D quantity and should be 2.45 sigma. So I stated here that we consider uncertainty to be 1 dimensional. We may need to revisit this when the Raster Attribute Table is implemented and we add horizontal uncertainty.</p>
-</annotation><annotation id="_658934df-2faf-eb43-8b2c-6faac9ad7f06" reviewer="Lawrence Haynes Haselmaier" from="classtart" to="classend" type="review" date="2026-11-29T00:00:00Z" semx-id="_658934df-2faf-eb43-8b2c-6faac9ad7f06"><p id="_894ec5fe-4297-ba74-6c59-5f49a6dffd57" semx-id="_894ec5fe-4297-ba74-6c59-5f49a6dffd57">Chair has action to draft a request to S-100 to add an “Other” designation. Selection of “Other” would be accompanied by a free text description of the not-otherwise-specified designation.</p>
+<annotation-container><annotation id="_e1f82255-7de2-6f21-7861-3a37997b56fd" reviewer="Lawrence Haynes Haselmaier" from="lhh1-start1" to="lhh1-end1" type="review" date="2026-12-07T00:00:00Z" semx-id="_e1f82255-7de2-6f21-7861-3a37997b56fd"><p id="_83f606e5-26b8-e391-e390-5ab71dda1313" semx-id="_83f606e5-26b8-e391-e390-5ab71dda1313">From J. Le Deunf – It would be helpful to specify and/or indicate the amended §</p>
+</annotation><annotation id="_04187b1b-7bc7-e962-d414-d0c1fda83ff8" reviewer="Lawrence Haynes Haselmaier" from="itd" to="conlev" type="review" date="2026-12-07T00:00:00Z" semx-id="_04187b1b-7bc7-e962-d414-d0c1fda83ff8"><p id="_4ef9826f-2696-6d36-8ea5-d7dbfe03e75b" semx-id="_4ef9826f-2696-6d36-8ea5-d7dbfe03e75b">After Andy/Anthony/Lawrence meeting: UKHO — added this in as discussed. Looking in S-44 section 2.7 as a guide to how confidence level and SD interact it is more complicated when we get to the horizontal uncertainty as technically this is a 2D quantity and should be 2.45 sigma. So I stated here that we consider uncertainty to be 1 dimensional. We may need to revisit this when the Raster Attribute Table is implemented and we add horizontal uncertainty.</p>
+</annotation><annotation id="_658934df-2faf-eb43-8b2c-6faac9ad7f06" reviewer="Lawrence Haynes Haselmaier" from="classtart" to="classend" type="review" date="2026-12-07T00:00:00Z" semx-id="_658934df-2faf-eb43-8b2c-6faac9ad7f06"><p id="_894ec5fe-4297-ba74-6c59-5f49a6dffd57" semx-id="_894ec5fe-4297-ba74-6c59-5f49a6dffd57">Chair has action to draft a request to S-100 to add an “Other” designation. Selection of “Other” would be accompanied by a free text description of the not-otherwise-specified designation.</p>
 </annotation></annotation-container></metanorma>

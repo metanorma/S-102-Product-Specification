@@ -196,7 +196,7 @@
 </table>
 </clause></preface><sections>
 
-<clause id="_d73814d2-d799-b6ad-9201-6bf1623763b7" anchor="sec-overview" obligation="normative">
+<clause id="_d1f3215e-e0e3-f335-433e-51c7eb48b5a7" anchor="sec-overview" obligation="normative">
 <title id="_6a13218d-655a-ce5a-a75b-2a8f4a2affc3">Overview</title>
 <p id="_63d21965-446c-02b9-fecb-699d6e8faa7a">With the advent of electronic navigation and the technological progress of surveying systems and production capabilities, the ability to enhance maritime navigation with the portrayal of high-resolution bathymetry has become a requirement. The provision and utilization of such data in a standardized format is essential to support the safe and precise navigation of marine vessels, and furthermore an important basis for many other maritime applications.</p>
 
@@ -205,10 +205,10 @@
 <p id="_b83bc247-8615-c795-0bf2-b55449a37e69">This document describes an S-100 compliant product specification for a bathymetric surface product. Incorporating aspects of the navigation surface concept <eref type="inline" bibitemid="NavigationSurface" citeas="The Navigation Surface"><display-text>[Smith et al, 2002]</display-text></eref>, an S-102 bathymetric surface product is a digital elevation model which represents the seafloor in a regular grid structure. It can be used alone or as an important element/source for future S-100 conformant ECDIS navigation. The product specification is based on the IHO S-100 framework specification and the ISO 19100 series of standards. It comprises the content model (spatial structure and metadata), encoding structure, portrayal and exchange file format for a bathymetric surface product.</p>
 </clause>
 
-<references id="_aa735420-6f65-9428-680c-892ec7d2eed3" normative="true" obligation="informative">
+<references id="_1c7695ad-99f9-e311-c6e8-b5ad97fa33b0" normative="true" obligation="informative">
 <title id="_72654c3d-2b1e-ad22-df33-e3b55e043dfd">References</title>
-<bibitem id="_85a27883-9ed3-f9ed-897e-763450c0bbf6" type="standard" schema-version="v1.5.6" anchor="iho-s100">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_addc5562-c29a-0adb-465f-aba81fd8c0a5" type="standard" schema-version="v1.5.6" anchor="iho-s100">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" type="main">IHO Universal Hydrographic Data Model</title>
 
@@ -288,8 +288,8 @@
     <validityBegins>2024-06-07</validityBegins>
   </validity>
 </bibitem>
-<bibitem id="_9a1bc966-e3fc-97df-ec00-952c79f7eae1" type="standard" schema-version="v1.5.6" anchor="iho-s44">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_127d3be6-3724-d285-583f-a48cf066a272" type="standard" schema-version="v1.5.6" anchor="iho-s44">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" type="main">IHO Standards for Hydrographic Surveys</title>
 
@@ -380,8 +380,8 @@
     <validityBegins>2024-10-01</validityBegins>
   </validity>
 </bibitem>
-<bibitem id="_50fac3a3-edd6-23a2-4d10-c7da9e6cec6a" type="standard" schema-version="v1.5.6" anchor="iho-s4">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_b86b2cad-bec2-cb0d-c875-49b677c3e48d" type="standard" schema-version="v1.5.6" anchor="iho-s4">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" type="main">Regulations for International (INT) Charts and Chart Specifications of the IHO</title>
 
@@ -539,8 +539,8 @@
     <validityBegins>2026-03-01</validityBegins>
   </validity>
 </bibitem>
-<bibitem id="_77258af4-77fd-d858-e201-afc4215a398b" type="standard" schema-version="v1.5.6" anchor="iho-s32">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_8a85dc10-ab88-4568-0b94-03bfcc55df93" type="standard" schema-version="v1.5.6" anchor="iho-s32">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" type="main">Hydrographic Dictionary — Glossary of ECDIS Related Terms</title>
 
@@ -630,8 +630,8 @@
     <validityBegins>1994-01-01</validityBegins>
   </validity>
 </bibitem>
-<bibitem id="_d53c96e6-39da-309d-e3ce-9dad5af03f21" type="standard" schema-version="v1.5.6" anchor="iso-8601">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_b1928b7a-411c-9990-4226-3438a02bebc0" type="standard" schema-version="v1.5.6" anchor="iso-8601">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Data elements and interchange formats</title>
 
@@ -746,8 +746,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_29c693ae-cc27-2904-d494-f8352c32365c" type="standard" schema-version="v1.5.6" anchor="iso-639-2">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_0b350f82-97c9-f73a-d167-cc4b7e69eeb4" type="standard" schema-version="v1.5.6" anchor="iso-639-2">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-main">Codes for the representation of names of languages</title>
 
@@ -836,8 +836,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_71ad2f27-b021-b9c8-960e-394cbd97a052" type="standard" schema-version="v1.5.6" anchor="iso-19103">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_e35d5710-1fb8-452f-594e-4b9e0f27944f" type="standard" schema-version="v1.5.6" anchor="iso-19103">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -936,8 +936,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_c12cbfe5-b03d-b29c-a948-de8a7f57532b" type="standard" schema-version="v1.5.6" anchor="iso-19111">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_0f6cab74-7411-e26c-6153-d5da9211c0ac" type="standard" schema-version="v1.5.6" anchor="iso-19111">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1044,8 +1044,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_eeddddfe-b802-0243-6108-a25ec3ce02dd" type="standard" schema-version="v1.5.6" anchor="iso-19115-1">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_2c07a5ac-a19c-aa9e-a8ff-170b0c2bf793" type="standard" schema-version="v1.5.6" anchor="iso-19115-1">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1147,8 +1147,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_f05b8dd0-40d0-03cd-e605-a337c6669be7" type="standard" schema-version="v1.5.6" anchor="iso-19115-2">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_0bc7b77b-a8c7-9d98-1d06-7c7211f72e53" type="standard" schema-version="v1.5.6" anchor="iso-19115-2">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1244,8 +1244,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_9b453dcb-d128-be12-b612-37239c2d5237" type="standard" schema-version="v1.5.6" anchor="iso-19115-3">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_82aaf613-1d29-97f8-3aba-3d2c4d32c62c" type="standard" schema-version="v1.5.6" anchor="iso-19115-3">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1340,8 +1340,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_aabe242c-827d-aded-b241-3be464d2f755" type="standard" schema-version="v1.5.6" anchor="iso-19123">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_981221bf-4e5c-b30f-9d31-86adb38fcc06" type="standard" schema-version="v1.5.6" anchor="iso-19123">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1438,8 +1438,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_42865f1f-c964-6277-089f-451bd6a8d012" type="standard" schema-version="v1.5.6" anchor="iso-19129">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_335d8aaf-9487-d8e0-d596-126f3008ec83" type="standard" schema-version="v1.5.6" anchor="iso-19129">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1520,8 +1520,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_072ae6ea-c32a-ee75-4ada-18a46c3bf283" type="standard" schema-version="v1.5.6" anchor="iso-19131">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_702112b8-d152-43ac-c119-b30c60051b91" type="standard" schema-version="v1.5.6" anchor="iso-19131">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1633,8 +1633,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_fb6dfb2c-52b4-b946-2d54-3423be55a90c" type="standard" schema-version="v1.5.6" anchor="iso-iec-19501">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_c3d2e30f-3866-1060-a46e-5861e8b23953" type="standard" schema-version="v1.5.6" anchor="iso-iec-19501">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Information technology</title>
 
@@ -1729,8 +1729,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_f0138469-f223-57d9-3f72-c5380aa5a6d3" type="standard" schema-version="v1.5.6" anchor="iso3166">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_755c0df0-0055-5891-24bf-87741e7b4a1b" type="standard" schema-version="v1.5.6" anchor="iso3166">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-main">Codes for the representation of names of countries and their subdivisions</title>
 
@@ -1830,8 +1830,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_8ef4b956-75e3-1342-7c40-f97b42479ec4" type="standard" schema-version="v1.5.6" anchor="iso-ts-19130">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_684e75df-7315-39d1-cd88-a074cf01fc5f" type="standard" schema-version="v1.5.6" anchor="iso-ts-19130">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -1920,8 +1920,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_a861a13f-ad85-ef54-117a-3cd1d1125bef" type="standard" schema-version="v1.5.6" anchor="iso-ts-19130-2">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_4a7eaac9-2459-857c-6909-1c79311ff295" type="standard" schema-version="v1.5.6" anchor="iso-ts-19130-2">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -2014,8 +2014,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_1e480f9d-5af5-8714-7749-84a2be86fb1e" type="standard" schema-version="v1.5.6" anchor="iso-19139-1">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_a846e991-6257-95ed-433e-817728fe1e7e" type="standard" schema-version="v1.5.6" anchor="iso-19139-1">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -2110,8 +2110,8 @@
     <city>Geneva</city>
   </place>
 </bibitem>
-<bibitem id="_255389b4-d1aa-4dee-4e8e-1acce13b6695" type="standard" schema-version="v1.5.6" anchor="iso-10646-1">
-  <fetched>2026-11-29</fetched>
+<bibitem id="_fc5a599b-f8d1-3843-d7b7-1777154ba02d" type="standard" schema-version="v1.5.6" anchor="iso-10646-1">
+  <fetched>2026-12-07</fetched>
   
 <title language="en" script="Latn" type="title-intro">Information technology</title>
 
