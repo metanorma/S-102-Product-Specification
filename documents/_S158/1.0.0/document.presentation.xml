@@ -2203,9 +2203,9 @@ As amended by Amendment 1, 2018.</formattedref><docidentifier type="metanorma-or
 </clause>
 
 
-</sections><bibliography><references id="_a2c64697-430e-bf4d-be2c-22db1ffc3b0a" normative="false" obligation="informative" semx-id="_a2c64697-430e-bf4d-be2c-22db1ffc3b0a" hidden="true" displayorder="14">
-<title id="_79a2af9e-6853-19a3-fcb8-27eb8dad0c44" semx-id="_2b4ed339-a7ed-1bbb-9576-55fcbc1ace3a">Bibliography</title><fmt-title depth="1" id="_2da55403-b11b-078e-f7e8-f49a7def2e71"><semx element="title" source="_79a2af9e-6853-19a3-fcb8-27eb8dad0c44">Bibliography</semx></fmt-title><bibitem id="ISO_19101" type="standard" schema-version="v1.5.6" anchor="ISO_19101" hidden="true" semx-id="_aceea05d-c35a-393e-c5bd-0f40a5a2062e"><formattedref>ISO 19101: Geographic information — Reference model, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/26002.html">https://www.iso.org/standard/26002.html</fmt-link>).</formattedref>
-  <fetched>2026-12-07</fetched>
+</sections><bibliography><references id="_e834bf44-d97d-b699-71d2-674a6502045a" normative="false" obligation="informative" semx-id="_e834bf44-d97d-b699-71d2-674a6502045a" hidden="true" displayorder="14">
+<title id="_79a2af9e-6853-19a3-fcb8-27eb8dad0c44" semx-id="_2b4ed339-a7ed-1bbb-9576-55fcbc1ace3a">Bibliography</title><fmt-title depth="1" id="_2da55403-b11b-078e-f7e8-f49a7def2e71"><semx element="title" source="_79a2af9e-6853-19a3-fcb8-27eb8dad0c44">Bibliography</semx></fmt-title><bibitem id="ISO_19101" type="standard" schema-version="v1.5.6" anchor="ISO_19101" hidden="true" semx-id="_1f62abff-9bcd-3091-0610-c443d52a583d"><formattedref>ISO 19101: Geographic information — Reference model, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/26002.html">https://www.iso.org/standard/26002.html</fmt-link>).</formattedref>
+  <fetched>2026-12-31</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -2380,8 +2380,8 @@ As amended by Amendment 1, 2018.</formattedref><docidentifier type="metanorma-or
   <place>
     <city>Geneva</city>
   </place>
-</bibitem><bibitem id="ISO_19107" type="standard" schema-version="v1.5.6" anchor="ISO_19107" hidden="true" semx-id="_b0c30094-f77f-35fb-c639-46ddb4efee85"><formattedref>ISO 19107: Geographic information — Spatial schema, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/66175.html">https://www.iso.org/standard/66175.html</fmt-link>).</formattedref>
-  <fetched>2026-12-07</fetched>
+</bibitem><bibitem id="ISO_19107" type="standard" schema-version="v1.5.6" anchor="ISO_19107" hidden="true" semx-id="_92970d76-305b-4877-e851-9071a232faa1"><formattedref>ISO 19107: Geographic information — Spatial schema, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/66175.html">https://www.iso.org/standard/66175.html</fmt-link>).</formattedref>
+  <fetched>2026-12-31</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
@@ -2558,8 +2558,8 @@ As amended by Amendment 1, 2018.</formattedref><docidentifier type="metanorma-or
   <place>
     <city>Geneva</city>
   </place>
-</bibitem><bibitem id="ISO_19103" type="standard" schema-version="v1.5.6" anchor="ISO_19103" hidden="true" semx-id="_1cb41878-da39-157d-8241-56401454625b"><formattedref>ISO 19103: Geographic information — Conceptual schema language, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/83454.html">https://www.iso.org/standard/83454.html</fmt-link>).</formattedref>
-  <fetched>2026-12-07</fetched>
+</bibitem><bibitem id="ISO_19103" type="standard" schema-version="v1.5.6" anchor="ISO_19103" hidden="true" semx-id="_62ea4f21-bd27-7777-bb48-7d4e40e4c9e6"><formattedref>ISO 19103: Geographic information — Conceptual schema language, International Organization for Standardization (ISO) (<fmt-link target="https://www.iso.org/standard/83454.html">https://www.iso.org/standard/83454.html</fmt-link>).</formattedref>
+  <fetched>2026-12-31</fetched>
   
 <title language="en" script="Latn" type="title-intro">Geographic information</title>
 
